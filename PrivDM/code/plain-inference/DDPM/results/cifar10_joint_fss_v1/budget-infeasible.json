@@ -1,0 +1,32 @@
+{
+  "status": "no_common_measured_witness",
+  "budgets": {
+    "online_s": 2666.0108588748,
+    "comm_B": 17890790424.0,
+    "endpoint_calls": 29744174.4,
+    "offline_s": 4094.4822713288013,
+    "key_B": 947567417580.8
+  },
+  "baseline": {
+    "online_s": 4443.351431458,
+    "comm_B": 29817984040.0,
+    "endpoint_calls": 49573624.0,
+    "offline_s": 5118.102839161002,
+    "key_B": 1184459271976.0
+  },
+  "uniform": {
+    "online_s": 3006.513518879,
+    "comm_B": 24191031880.0,
+    "endpoint_calls": 49068754.0,
+    "offline_s": 3038.9609564020066,
+    "key_B": 817187260456.0
+  },
+  "cheap": {
+    "online_s": 1579.3251193170001,
+    "comm_B": 18532657160.0,
+    "endpoint_calls": 48164.0,
+    "offline_s": 1381.4186072460143,
+    "key_B": 513130597416.0
+  },
+  "architecture_fit_used": false
+}

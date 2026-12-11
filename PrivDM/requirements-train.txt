@@ -1,0 +1,15 @@
+numpy==1.26.4
+scipy==1.15.3
+jax[cuda12]==0.6.2
+jaxlib==0.6.2
+jax-cuda12-plugin==0.6.2
+jax-cuda12-pjrt==0.6.2
+flax==0.10.7
+optax==0.2.8
+orbax-checkpoint==0.11.36
+tensorstore==0.1.78
+ml_dtypes==0.5.4
+PyYAML==6.0.3
+msgpack==1.1.2
+Pillow==12.1.1
+tqdm==4.67.3

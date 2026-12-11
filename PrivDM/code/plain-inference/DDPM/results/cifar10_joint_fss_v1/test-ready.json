@@ -1,0 +1,70 @@
+{
+  "checkpoints": {
+    "official-3342": "f958e70555d4c4f75a0b3c677eead8fbc39625dc74a42653bdad422878ce7240",
+    "selected-3342": "5686b3956c2d39548ee018a86c5bbcdacab253f8cd6405994421228d45f1b82e",
+    "uniform-3342": "7c1322a8824a7720374e37c60bd650199fb9262173721fbfec92c74b7351b973",
+    "location-3342": "58811e3e68208982bfdd2750afb7b5a8e313e602fb20852eb7cf332dad56be13",
+    "timestep-3342": "f9371da18d2ba2b7eadb03868549b64f535df6dfe922e670ccc5687435585ffa"
+  },
+  "selection_sha256": "b8b16268e1fd60a32460294ee5b9c6bcaec27cebfa1a09dfd98547ca5696fec6",
+  "seeds": [
+    8341
+  ],
+  "source": "2c2363b063874da3c365d2a01f7dec2b8301161057a1836b0c5a2abbae9e3157",
+  "arms": [
+    "official",
+    "selected",
+    "uniform",
+    "location",
+    "timestep"
+  ],
+  "budget_sha256": "8877faee10f59d80adbef7231055b0ac9c1e4945259a0582b6d770ccab93bcea",
+  "selections": {
+    "uniform": "dbc6fc57d2f29f057a499d57b15156570af70a2a184003ce431c73c56e656cfd",
+    "location": "355b5d0cd18b1c4aa92f86d01190060c77903c66b90c53317d1fc7e02a93727a",
+    "timestep": "5bd81bfa989bcac274a2815c71c6e315d05ab3e200965255181f2097c37f0d6c"
+  },
+  "metric_source_sha256": "ddd6262bdf5ea68f7f2c4ca4237fa6f138d0254e418dd23f8225dafbbe524c54",
+  "protocol": "Clean-FID/KID cifar10/train/clean; 50000 samples per seed",
+  "training_seeds": [
+    3342
+  ],
+  "selection_sampling_seeds": [
+    7341
+  ],
+  "artifacts": {
+    "results/cifar10_joint_fss_v1/budget.json": "8877faee10f59d80adbef7231055b0ac9c1e4945259a0582b6d770ccab93bcea",
+    "results/cifar10_joint_fss_v1/new-prices.json": "0c760691c25ac8fbb5226a2f2a6faa460a886a55e15ee12fcd3b40115d2cbecb",
+    "results/cifar10_joint_fss_v1/roster.json": "b3a617c66473eaab0ec2673a11143eca64c9d11428b98ce96dc92d5bf34f078d",
+    "results/cifar10_joint_fss_v1/classifier.pt": "ceadea051fbf4bafdb6ae3c394209f7c5425bcc3fe51fcdd3b9ee03da7764dfe",
+    "results/cifar10_joint_fss_v1/profile.json": "0196e38267a9d88b92a56d628cccdbc0258380b087d26f5696267bcbc5999ab1",
+    "results/cifar10_joint_fss_v1/diffusion-schedule.json": "2d0da0315ddf591db61a9f49f77060b727d72943651cf40fe954333ced78bcae",
+    "results/cifar10_joint_fss_v1/operator_coefficients.json": "6beef43a1e48313313f20347b7442c40c80342c3ee940cc94c99d6801177cfbc",
+    "results/cifar10_joint_fss_v1/split_indices.npz": "4388931d3f80cb0db8878a1125bbeebe81a5681908d10dbe560ddd8b5d9a051b",
+    "results/cifar10_joint_fss_v1/fair/cost-targets.json": "b82b62790da7f7a5b2b9aefc128c1ad215f00d243d6302c1359f4916aa5c833f",
+    "results/cifar10_joint_fss_v1/selection.json": "b8b16268e1fd60a32460294ee5b9c6bcaec27cebfa1a09dfd98547ca5696fec6",
+    "results/cifar10_joint_fss_v1/ablations/uniform/selection.json": "dbc6fc57d2f29f057a499d57b15156570af70a2a184003ce431c73c56e656cfd",
+    "results/cifar10_joint_fss_v1/ablations/location/selection.json": "355b5d0cd18b1c4aa92f86d01190060c77903c66b90c53317d1fc7e02a93727a",
+    "results/cifar10_joint_fss_v1/ablations/timestep/selection.json": "5bd81bfa989bcac274a2815c71c6e315d05ab3e200965255181f2097c37f0d6c",
+    "results/cifar10_joint_fss_v1/metric-reference/reference.json": "b4fece2e80421dac01bb8385c42fca082c7a3cfceee56220712139487161df5b",
+    "results/cifar10_joint_fss_v1/metric-reference/cifar10-train-clean-features.npy": "76e8c13e3bb014f2c54bd07bb26749cc3cff29dafe55e67671dfdd65451d69d2",
+    "secure_diff_nas/cifar10_metrics.py": "ddd6262bdf5ea68f7f2c4ca4237fa6f138d0254e418dd23f8225dafbbe524c54",
+    "secure_diff_nas/cifar10_metric_reference.py": "f78a4336ea0f42d1224891b0c127a1b58779cf63a8f43652b7d6ec98033bb173",
+    "secure_diff_nas/joint_fss_routes.py": "6f254e4431c8d7faecd707075658016533f73e38e35bafa381a6bd66add938a3",
+    "secure_diff_nas/joint_fss_evaluate.py": "ed82f71d23185e24bbdca2f018e3bb8ca9af8517bec82621107522c49820c1f4",
+    "secure_diff_nas/cifar10_q24.py": "39dad094c61286f3f9965fa0f84292e6095c2d56af6f368f24f15880e8120137",
+    "secure_diff_nas/cifar10_campaign.py": "9422a4d1e4b5468837dcc7fe9a60bf45b1e86705ae2d88a8e96c9fb9895e5d6c",
+    "secure_diff_nas/cifar10_frozen.py": "8728236bf5bbfe460f31c61b9f8b04826b6b71ac98cfd7c99a5776ee4e4106ab",
+    "secure_diff_nas/joint_fss_space.py": "78cd5a63cba54218ca0d7417253ba3678aef139f308ff01759f87cd4e242d78a",
+    "secure_diff_nas/cifar10_search.py": "880ff2517fa73f1a07187212ff9ae398f63bf401ea2e64f2f8f39a365791257b",
+    "secure_diff_nas/model.py": "4bf52a6a2a12635538d03f3c13e4401bd9985e9dd9746e33244019e6117d3836",
+    "secure_diff_nas/operators.py": "9c47a5d2c308a23ba69fa3e6b8e6034bd24680f8b2efaeaf9eb3c59aea064b95",
+    "secure_diff_nas/datasets.py": "debfa4954ccb255859fb381dad986ba53f73093729108c802518f1f18f588835",
+    "results/cifar10_joint_fss_v1/deployment-runtime.yaml": "6f431d7bcae829b4157bcafd902856b189267a929d7a4606e194fbec7c30e56a",
+    "results/cifar10_joint_fss_v1/official-3342/complete.json": "3858813ba67e9f0e0d98da0c5194d0071f9e5134c0d731f580aff631cabb8b7d",
+    "results/cifar10_joint_fss_v1/selected-3342/complete.json": "e2d117aaa5bb6d1828aa478ea8d90844e7f1301093a1dd35606d3e25a29f52b7",
+    "results/cifar10_joint_fss_v1/uniform-3342/complete.json": "e7e07a76440d5cb973f26a397551944f655441add1c08976f2d37ad2811f2dfd",
+    "results/cifar10_joint_fss_v1/location-3342/complete.json": "caf5b2677944630c0e5ef85b6d7cea75053bec91f0aceb2f8dc034df5f1442fa",
+    "results/cifar10_joint_fss_v1/timestep-3342/complete.json": "a1c69cbbabfc55081322d660d56047f8d06438a154884f1975ebbb7898c5ff51"
+  }
+}

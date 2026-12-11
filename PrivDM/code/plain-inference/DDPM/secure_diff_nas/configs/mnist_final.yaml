@@ -1,0 +1,2 @@
+extends: mnist_search.yaml
+frozen_manifest: results/frozen_manifest.json

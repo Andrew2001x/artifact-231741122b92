@@ -1,0 +1,28 @@
+{
+  "budgets": {
+    "online_s": 2666.0108588748,
+    "comm_B": 19459290018.0,
+    "endpoint_calls": 29744174.4,
+    "offline_s": 4094.4822713288013,
+    "key_B": 947567417580.8
+  },
+  "fractions": {
+    "online_s": 0.6,
+    "comm_B": 0.6526024694324036,
+    "endpoint_calls": 0.6,
+    "offline_s": 0.8,
+    "key_B": 0.8
+  },
+  "witness": "cheap",
+  "anchor_sha256": "ba31522d7de18573865adec04eedf794a159ce651b03579fe5d248fd1531d320",
+  "student_s0_sha256": "2c2363b063874da3c365d2a01f7dec2b8301161057a1836b0c5a2abbae9e3157",
+  "architecture_fit_used": false,
+  "original_budgets": {
+    "online_s": 2666.0108588748,
+    "comm_B": 17890790424.0,
+    "endpoint_calls": 29744174.4,
+    "offline_s": 4094.4822713288013,
+    "key_B": 947567417580.8
+  },
+  "revision": "initial caps had no joint witness; preregistered 5% margin above measured cheap-policy costs"
+}

@@ -1,0 +1,44 @@
+{
+  "kind": "cifar10_dataset_check",
+  "status": "pass",
+  "dataset": {
+    "name": "cifar10",
+    "image_size": 32,
+    "channels": 3,
+    "num_classes": 10,
+    "train_size": 50000,
+    "test_size": 10000,
+    "image_shape": [
+      32,
+      32,
+      3
+    ]
+  },
+  "train_shape": [
+    50000,
+    32,
+    32,
+    3
+  ],
+  "train_class_counts": [
+    5000,
+    5000,
+    5000,
+    5000,
+    5000,
+    5000,
+    5000,
+    5000,
+    5000,
+    5000
+  ],
+  "official_test_accessed": false,
+  "partitions": {
+    "calibration": 500,
+    "pilot": 500,
+    "architecture_fit": 2500,
+    "selection_holdout": 2500,
+    "classifier_train": 44000
+  },
+  "split_indices": "results/cifar10_joint_fss_v1/split_indices.npz"
+}

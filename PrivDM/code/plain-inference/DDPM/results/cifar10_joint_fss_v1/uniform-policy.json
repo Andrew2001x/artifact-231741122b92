@@ -1,0 +1,1917 @@
+[
+  {
+    "act_time_mlp": {
+      "silu": "s_gate"
+    },
+    "downs_0/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_0/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_0/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_0/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_0/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_1/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_1/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_1/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_1/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_1/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_3/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_3/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_3/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_3/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_3/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_3/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_3/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "downs_4/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_4/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_4/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_4/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_4/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_4/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_4/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "downs_6/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_6/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_6/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_6/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_6/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_7/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_7/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_7/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_7/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_7/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_9/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_9/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_9/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_9/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_9/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_10/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_10/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_10/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_10/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_10/act_out": {
+      "silu": "s_gate"
+    },
+    "mid_0/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "mid_0/act_in": {
+      "silu": "s_gate"
+    },
+    "mid_0/act_time": {
+      "silu": "s_gate"
+    },
+    "mid_0/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "mid_0/act_out": {
+      "silu": "s_gate"
+    },
+    "mid_0/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "mid_0/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "mid_1/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "mid_1/act_in": {
+      "silu": "s_gate"
+    },
+    "mid_1/act_time": {
+      "silu": "s_gate"
+    },
+    "mid_1/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "mid_1/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_0/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_0/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_0/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_0/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_0/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_1/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_1/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_1/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_1/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_1/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_2/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_2/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_2/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_2/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_2/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_4/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_4/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_4/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_4/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_4/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_5/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_5/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_5/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_5/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_5/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_6/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_6/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_6/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_6/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_6/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_8/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_8/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_8/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_8/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_8/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_8/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_8/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "ups_9/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_9/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_9/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_9/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_9/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_9/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_9/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "ups_10/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_10/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_10/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_10/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_10/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_10/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_10/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "ups_12/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_12/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_12/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_12/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_12/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_13/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_13/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_13/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_13/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_13/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_14/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_14/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_14/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_14/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_14/act_out": {
+      "silu": "s_gate"
+    },
+    "out_norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "act_final": {
+      "silu": "s_gate"
+    }
+  },
+  {
+    "act_time_mlp": {
+      "silu": "s_gate"
+    },
+    "downs_0/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_0/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_0/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_0/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_0/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_1/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_1/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_1/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_1/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_1/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_3/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_3/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_3/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_3/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_3/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_3/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_3/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "downs_4/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_4/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_4/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_4/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_4/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_4/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_4/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "downs_6/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_6/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_6/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_6/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_6/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_7/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_7/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_7/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_7/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_7/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_9/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_9/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_9/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_9/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_9/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_10/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_10/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_10/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_10/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_10/act_out": {
+      "silu": "s_gate"
+    },
+    "mid_0/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "mid_0/act_in": {
+      "silu": "s_gate"
+    },
+    "mid_0/act_time": {
+      "silu": "s_gate"
+    },
+    "mid_0/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "mid_0/act_out": {
+      "silu": "s_gate"
+    },
+    "mid_0/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "mid_0/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "mid_1/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "mid_1/act_in": {
+      "silu": "s_gate"
+    },
+    "mid_1/act_time": {
+      "silu": "s_gate"
+    },
+    "mid_1/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "mid_1/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_0/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_0/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_0/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_0/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_0/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_1/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_1/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_1/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_1/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_1/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_2/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_2/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_2/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_2/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_2/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_4/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_4/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_4/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_4/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_4/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_5/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_5/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_5/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_5/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_5/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_6/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_6/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_6/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_6/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_6/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_8/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_8/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_8/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_8/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_8/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_8/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_8/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "ups_9/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_9/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_9/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_9/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_9/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_9/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_9/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "ups_10/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_10/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_10/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_10/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_10/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_10/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_10/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "ups_12/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_12/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_12/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_12/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_12/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_13/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_13/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_13/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_13/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_13/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_14/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_14/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_14/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_14/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_14/act_out": {
+      "silu": "s_gate"
+    },
+    "out_norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "act_final": {
+      "silu": "s_gate"
+    }
+  },
+  {
+    "act_time_mlp": {
+      "silu": "s_gate"
+    },
+    "downs_0/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_0/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_0/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_0/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_0/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_1/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_1/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_1/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_1/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_1/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_3/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_3/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_3/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_3/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_3/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_3/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_3/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "downs_4/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_4/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_4/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_4/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_4/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_4/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_4/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "downs_6/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_6/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_6/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_6/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_6/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_7/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_7/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_7/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_7/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_7/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_9/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_9/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_9/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_9/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_9/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_10/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_10/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_10/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_10/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_10/act_out": {
+      "silu": "s_gate"
+    },
+    "mid_0/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "mid_0/act_in": {
+      "silu": "s_gate"
+    },
+    "mid_0/act_time": {
+      "silu": "s_gate"
+    },
+    "mid_0/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "mid_0/act_out": {
+      "silu": "s_gate"
+    },
+    "mid_0/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "mid_0/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "mid_1/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "mid_1/act_in": {
+      "silu": "s_gate"
+    },
+    "mid_1/act_time": {
+      "silu": "s_gate"
+    },
+    "mid_1/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "mid_1/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_0/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_0/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_0/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_0/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_0/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_1/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_1/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_1/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_1/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_1/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_2/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_2/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_2/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_2/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_2/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_4/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_4/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_4/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_4/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_4/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_5/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_5/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_5/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_5/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_5/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_6/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_6/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_6/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_6/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_6/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_8/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_8/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_8/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_8/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_8/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_8/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_8/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "ups_9/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_9/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_9/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_9/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_9/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_9/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_9/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "ups_10/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_10/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_10/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_10/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_10/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_10/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_10/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "ups_12/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_12/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_12/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_12/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_12/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_13/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_13/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_13/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_13/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_13/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_14/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_14/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_14/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_14/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_14/act_out": {
+      "silu": "s_gate"
+    },
+    "out_norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "act_final": {
+      "silu": "s_gate"
+    }
+  },
+  {
+    "act_time_mlp": {
+      "silu": "s_gate"
+    },
+    "downs_0/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_0/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_0/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_0/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_0/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_1/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_1/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_1/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_1/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_1/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_3/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_3/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_3/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_3/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_3/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_3/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_3/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "downs_4/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_4/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_4/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_4/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_4/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_4/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_4/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "downs_6/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_6/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_6/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_6/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_6/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_7/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_7/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_7/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_7/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_7/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_9/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_9/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_9/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_9/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_9/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_10/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_10/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_10/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_10/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_10/act_out": {
+      "silu": "s_gate"
+    },
+    "mid_0/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "mid_0/act_in": {
+      "silu": "s_gate"
+    },
+    "mid_0/act_time": {
+      "silu": "s_gate"
+    },
+    "mid_0/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "mid_0/act_out": {
+      "silu": "s_gate"
+    },
+    "mid_0/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "mid_0/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "mid_1/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "mid_1/act_in": {
+      "silu": "s_gate"
+    },
+    "mid_1/act_time": {
+      "silu": "s_gate"
+    },
+    "mid_1/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "mid_1/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_0/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_0/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_0/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_0/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_0/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_1/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_1/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_1/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_1/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_1/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_2/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_2/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_2/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_2/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_2/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_4/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_4/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_4/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_4/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_4/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_5/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_5/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_5/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_5/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_5/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_6/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_6/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_6/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_6/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_6/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_8/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_8/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_8/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_8/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_8/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_8/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_8/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "ups_9/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_9/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_9/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_9/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_9/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_9/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_9/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "ups_10/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_10/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_10/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_10/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_10/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_10/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_10/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "ups_12/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_12/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_12/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_12/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_12/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_13/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_13/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_13/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_13/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_13/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_14/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_14/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_14/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_14/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_14/act_out": {
+      "silu": "s_gate"
+    },
+    "out_norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "act_final": {
+      "silu": "s_gate"
+    }
+  },
+  {
+    "act_time_mlp": {
+      "silu": "s_gate"
+    },
+    "downs_0/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_0/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_0/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_0/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_0/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_1/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_1/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_1/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_1/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_1/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_3/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_3/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_3/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_3/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_3/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_3/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_3/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "downs_4/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_4/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_4/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_4/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_4/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_4/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_4/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "downs_6/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_6/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_6/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_6/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_6/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_7/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_7/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_7/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_7/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_7/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_9/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_9/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_9/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_9/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_9/act_out": {
+      "silu": "s_gate"
+    },
+    "downs_10/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_10/act_in": {
+      "silu": "s_gate"
+    },
+    "downs_10/act_time": {
+      "silu": "s_gate"
+    },
+    "downs_10/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "downs_10/act_out": {
+      "silu": "s_gate"
+    },
+    "mid_0/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "mid_0/act_in": {
+      "silu": "s_gate"
+    },
+    "mid_0/act_time": {
+      "silu": "s_gate"
+    },
+    "mid_0/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "mid_0/act_out": {
+      "silu": "s_gate"
+    },
+    "mid_0/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "mid_0/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "mid_1/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "mid_1/act_in": {
+      "silu": "s_gate"
+    },
+    "mid_1/act_time": {
+      "silu": "s_gate"
+    },
+    "mid_1/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "mid_1/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_0/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_0/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_0/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_0/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_0/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_1/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_1/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_1/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_1/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_1/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_2/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_2/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_2/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_2/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_2/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_4/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_4/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_4/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_4/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_4/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_5/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_5/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_5/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_5/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_5/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_6/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_6/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_6/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_6/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_6/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_8/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_8/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_8/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_8/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_8/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_8/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_8/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "ups_9/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_9/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_9/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_9/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_9/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_9/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_9/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "ups_10/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_10/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_10/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_10/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_10/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_10/AttentionBlock_0/norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_10/AttentionBlock_0/softmax": {
+      "exp": "e_pow4",
+      "recip": "r_secant"
+    },
+    "ups_12/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_12/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_12/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_12/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_12/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_13/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_13/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_13/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_13/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_13/act_out": {
+      "silu": "s_gate"
+    },
+    "ups_14/GroupNorm_0/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_14/act_in": {
+      "silu": "s_gate"
+    },
+    "ups_14/act_time": {
+      "silu": "s_gate"
+    },
+    "ups_14/GroupNorm_1/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "ups_14/act_out": {
+      "silu": "s_gate"
+    },
+    "out_norm/groupnorm": {
+      "norm": "g_quadratic"
+    },
+    "act_final": {
+      "silu": "s_gate"
+    }
+  }
+]

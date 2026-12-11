@@ -1,0 +1,2351 @@
+{
+  "checkpoint": "results/cifar10_joint_fss_v1/student-s0/weights.npz",
+  "checkpoint_sha256": "2c2363b063874da3c365d2a01f7dec2b8301161057a1836b0c5a2abbae9e3157",
+  "metrics": {
+    "online_s": 3006.513518879,
+    "comm_B": 24191031880.0,
+    "endpoint_calls": 49068754.0,
+    "offline_s": 3038.9609564020066,
+    "key_B": 817187260456.0
+  },
+  "requests": [
+    {
+      "rep": 0,
+      "metrics": {
+        "online_s": 3006.513518879,
+        "comm_B": 24191031880,
+        "endpoint_calls": 49068754,
+        "offline_s": 3038.9609564020066,
+        "key_B": 817187260456
+      },
+      "request": {
+        "kind": "cifar10_formal_capacity",
+        "steps": 5,
+        "binary_sha256": "c6dbd0c3b6d7ea208cb1341f4cbab2731beab8f4d0b2fbe12748590e2c396def",
+        "status": "pass",
+        "path": "results/cifar10_joint_fss_v1/secure/requests/2d132533bd19a16e8b75",
+        "payload_sha256": {
+          "fixture.json": "d063bdeee720ba8e6dde679d362ae01462939ce4e6d35574307c0d4177a6f6c9",
+          "weights/index.txt": "b88a5edc45468dedc78a9f7a85e92a3473338ebcb24279506718fd00481e1f3d",
+          "input.i64": "93d791dd13d7016db1e732f5db99ac550583838391b4a2a1f5719fb7ed1fec9e",
+          "label.i64": "a52d4cc58bb450fadf4bdb67ce05f72b0ce37107413e6a085cf7c25524ae7a01",
+          "matched-policy.txt": "f87cd35dd0ba3274ac35e1c4d9e19d0f857ce5026869b21aa85170a05e00b7b5",
+          "matched-geometry.txt": "bc0483e40d587d6df8fe88b948c9bf55f3186a5bbf74a77c87892b205007ea85",
+          "site-policy-steps.txt": "40cc9ceb633e0e8c71d274eb7e982aeda93d5d030aad10d317b3fca476461b69",
+          "sampler.npz": "b3e6f6d82d3c03a5d7e18d5adefd041442f92dac10cf72525ac3f1a75e7e63f3",
+          "weights/tensor-000.i64": "bb6411d0df9138fe9fb320a9f67a621e2977be053a162f4d45f65cd82dbed643",
+          "weights/tensor-001.i64": "1ef656c610d23fa29ca1bc913d04ae26ffe0d61df9a88e2ec09f684896362eea",
+          "weights/tensor-002.i64": "7b2af9dd96646401072d96be821e0659a6c1c33bca33898c87e4087c14cdd883",
+          "weights/tensor-003.i64": "c84827d1b442db2fc05190670d45a71886e757a25d9619a43f78a11e862c59fe",
+          "weights/tensor-004.i64": "42db002e84baad1aa6178d95b87e87006649e53188b6bebb652180acecac9ffb",
+          "weights/tensor-005.i64": "ecf734dab3d3875c955c426c448940e7f90be5b5431241fb7735227adc0643e7",
+          "weights/tensor-006.i64": "b1c2e6101b45f18b16c1b6f61bce999999bbeb5f5b9802103483aac1492fbf04",
+          "weights/tensor-007.i64": "955c904f2952d9ada571f636c251f5a0e5ff33e653c693179aa1e975e413cf1c",
+          "weights/tensor-008.i64": "4d7eefa33fd8e96e0ebdd1cc70e16b47b2d34bd0534f7796c07e311355832b70",
+          "weights/tensor-009.i64": "5ba5158abe5c72770eb2d0ce22da363e41e41d4729fe4478770c1d7c1f0e0f0f",
+          "weights/tensor-010.i64": "416373c74d88a779f876f9dde38960e8c17b134fed01f628f43217954978c620",
+          "weights/tensor-011.i64": "7891855306cca25f5708345ea4e7ad4671ebf461787e535ac4217168843105b0",
+          "weights/tensor-012.i64": "e1f7e6c5a11abe3df38525fb6eb97e058d7bf6cb97ed3d5d94a53e543fd4d948",
+          "weights/tensor-013.i64": "ffddc721a69ff5600823b1c1f31a3654cce6f47e4e51bd7bc331c96cb4d90b1d",
+          "weights/tensor-014.i64": "7e9d1585ae7af7e375d3009b93ec151b380fbb9505b7e2efc5694151d985abe4",
+          "weights/tensor-015.i64": "beb99067d9dc4bb6221dea5322207a9f4353395c24d22cdf80bdf1d4abdd55e7",
+          "weights/tensor-016.i64": "8d8d5b9cd4bced123570615c57ac700fd2f3441bb909e31b47acb528a41a3341",
+          "weights/tensor-017.i64": "47c61504c9c8eb25e71a99ced298ed5399d8243be16a7362a635e7dd08834ca2",
+          "weights/tensor-018.i64": "b589eb4255a19ff3e59d5d962fabe3cfd7eb54da53c2888a4e70662fc55d770f",
+          "weights/tensor-019.i64": "069bd2fbc2dc00d6fdcdf3b21ce0f00655ceb63a02ce075749fc96c7e9834e4c",
+          "weights/tensor-020.i64": "9e216ad09ac53a881d0184c67850669c07e02675c394fb2a19f2c4c8c384e3a6",
+          "weights/tensor-021.i64": "add5f878f439a91b04ad79e2ee46009dc4454d454d53098e9290721c5c9da8d9",
+          "weights/tensor-022.i64": "e4fa187687ea16da988aca86d59736be5736ec1acd808835dd22b2e8b80892a3",
+          "weights/tensor-023.i64": "b2c5a55734d173ca8f4da17f75a52fa8a9d8646e6cd187a7553afdf9cc7d0fec",
+          "weights/tensor-024.i64": "0503fae2f059a916a2708663b17d02021e86a1347635005a0d42b4c0f6ae0f97",
+          "weights/tensor-025.i64": "9d408b82bb89e949307b8ec22da5749b3df360b4787ba1078600763f34d0b592",
+          "weights/tensor-026.i64": "f325b37a52d88a118fc189ec7a74c000bf21a5f86b6712ac6c75316308ef58d2",
+          "weights/tensor-027.i64": "e29e7692fd3237e50a2cf493a11565103beb742316fed257246c921acbb48dd5",
+          "weights/tensor-028.i64": "6bc45f9817d579fe8be07b3d67d5e122518ac5d9c13a8c4cb50914246a227bf9",
+          "weights/tensor-029.i64": "b9471d0c789cc7a2fb2e82e9682fbe7f8fc2ff666812bb7e8d03f5c4895d31c1",
+          "weights/tensor-030.i64": "856e8876105db356a59c38ced649d5a3cdd779ab350369faa42352c6a66351d6",
+          "weights/tensor-031.i64": "bfc789c05622fbb225b4693b037d4d7846b3da34bb310285bdef0dbb2a119cae",
+          "weights/tensor-032.i64": "9e383858c0dd0b1adc7e7b424340455a6968bcb963119fda701f8fd0d1197549",
+          "weights/tensor-033.i64": "c801b0405d3bd433840cc4dd45556a9345260ba5027b0d19e2e9c7e8706e4782",
+          "weights/tensor-034.i64": "9a4b0ebfcbfa91ada66f0c1f5a499c795bd22611ed7091b33d6a6f0e52251c4f",
+          "weights/tensor-035.i64": "35f25f1e1c3a1e8f81e44f35bf68b5b01e41514432af011ad600efa5644f7f53",
+          "weights/tensor-036.i64": "d729941a7fb57a51f56a4cb6ef992813b9e7c42860add530d48f620912fcc635",
+          "weights/tensor-037.i64": "2bd0dee3aa742fc21f56fc9a12efc6862951cd7d2cbf198b94243a7d5386c124",
+          "weights/tensor-038.i64": "5aaf59b24c49002fe23315e0d61aad01640e196454bff5242359302af647d786",
+          "weights/tensor-039.i64": "733f00727c577e397ff6202c569b0c9efbb055811777d022cf4c7db57b0c87b9",
+          "weights/tensor-040.i64": "eb95e5b48e70b8628ee942407d30ae483eea9433f5fcfe789db1efd5ba8c5886",
+          "weights/tensor-041.i64": "060b021f10ea92b4c1d3c89412f345edb735d96544839225c8a7530d1b51ef11",
+          "weights/tensor-042.i64": "d678f6f223b7f14e1d03c72314655c5cd3389242fec7f70eb50b6fb9a0fc4835",
+          "weights/tensor-043.i64": "497e0158cd696ee2d933fd04ec86f651def050b0bcf4400655f65aaf06946e01",
+          "weights/tensor-044.i64": "479644e9d99e46467fb9d27640c38a443eabd688f2f6823ae22413e7afc6a125",
+          "weights/tensor-045.i64": "f97e240138574e3b2f276645ace690487e3380f08b8bbb7d19494e1661c47457",
+          "weights/tensor-046.i64": "8e4c7db08125d31d7e2ca2d3738356aebceb35ee4c7327003543cc19c7ab3818",
+          "weights/tensor-047.i64": "e66bc4b8a8ca588fdf81d32b0332e19b1198baefe2f7feecaa46d24e451ea3dc",
+          "weights/tensor-048.i64": "9e5da450684847b1a60f9d3366e5f3e87c4a108ba4ab00f4c4c22743cb3c0cb5",
+          "weights/tensor-049.i64": "602ea7fcbfd02654da474b5cdfe37a9e7f9f0002559a93665734fcfe0a7e7834",
+          "weights/tensor-050.i64": "69d43889b16eb46bf6bc84181913aede0c84d3028e50710088094f29ccb13510",
+          "weights/tensor-051.i64": "d6f0914c303ef635acf570041b2e3ce7bf814f86b45a3bd4d4917009b66247ff",
+          "weights/tensor-052.i64": "7275e35bc15ab047d247b164094c0db218b9981c1de0a4b20cd202b76dc96127",
+          "weights/tensor-053.i64": "199a30b23e3c1c0f7ceb1688d5bfba16c668b93003cc2a8c8ce3edda96c6e8db",
+          "weights/tensor-054.i64": "77cbd8273cf97326c5997e217f359e102a09c208204baa4c5a8e72c7a941f583",
+          "weights/tensor-055.i64": "5cb81b3045a96876e764a82b9ac57de491473b7272b84f65f9db9615386d9ee4",
+          "weights/tensor-056.i64": "a28c9d5c20af8323cd8d15ee10bbcbf82fcc7dcd34b526755838b129c6ee142a",
+          "weights/tensor-057.i64": "a932f787d6ac3cd803a6245a79c57df2a086753ab41e63844787e559d5a0073b",
+          "weights/tensor-058.i64": "14728de3a2f8934e2ed9b8896fed2bb42309fefcb07476f02b504b37516aa899",
+          "weights/tensor-059.i64": "c6c6d65eafb2f83c79861cb56acaff78151dbc15d9c03d168ac41d5ca587e47f",
+          "weights/tensor-060.i64": "8c856d1bed89e3f279ff26dc30dd3389c3fb501e157eb7f6f1a2f65d3c43c0d3",
+          "weights/tensor-061.i64": "6e770ae1f35d56aa762a9cb18beb0a7af42a8446c402381e6fcfec7285502416",
+          "weights/tensor-062.i64": "95145b16db89828aff6b96582806f78bb61950587cc314d1cfb44790acea442f",
+          "weights/tensor-063.i64": "90cc62d230b9f5dc3e00f22793163daeb54a0fc6f875374991aac1948a1a8341",
+          "weights/tensor-064.i64": "c6c560c66f192ad428f103c49447aad42d6ffd0b8516df60f676d166cb0ef932",
+          "weights/tensor-065.i64": "b0c2b5173990b360630dff79229627dfb7b8762c2985f8be28147acb97bc4fbc",
+          "weights/tensor-066.i64": "1b5e7d3ff1c58548258ccac9c4157ee46c9d7da5d92ada208d35fb2b49c6bbf8",
+          "weights/tensor-067.i64": "367d08ed72d7d52632362e17f4d3633ad475a3ba7d67e83bff8b6b2ea1fd2b9a",
+          "weights/tensor-068.i64": "856f688f95e0ec16b800bc2a10790aefa1dfa02c1db32b7d795a958fd1e90b78",
+          "weights/tensor-069.i64": "d2ba7cbbc6e969e299d25152218288a099908cc3e5390f59ce2a2f7e7ad012a7",
+          "weights/tensor-070.i64": "395c4eb94b351d46677f7aa30656fee3e6cb4e09b1d85b474e1395e9b39994a0",
+          "weights/tensor-071.i64": "88d77df33a53a9cef0af1c74b2105409734ee46fb0946a7726e6abddf0cadb0a",
+          "weights/tensor-072.i64": "ccb666fc60134206d7233d2fb47ad941a0a59ebe99600424a168aba1798cf1a2",
+          "weights/tensor-073.i64": "9667d6ae948a20cb1e5b9013da6375ad22120842245eca9e4addcb33d7ae4c32",
+          "weights/tensor-074.i64": "77e6c0680b147998f6ec5e2bd815a51de9ebd6cd2623ed3f8900e7ddbace6688",
+          "weights/tensor-075.i64": "1d6ae0a746009a6eff59aec16b666284e514085acd748356d22c2324e45dfdf0",
+          "weights/tensor-076.i64": "28291d249619db893868bd309233b79f37a92d430ac18fc93363b94cb5e66c37",
+          "weights/tensor-077.i64": "64e5df5e0e27ca6781a7d62668af1b3c51e0809d4200eb9992ffe56409c1f691",
+          "weights/tensor-078.i64": "8a36d8ab6cfb0dd409de4cadf744ea848677f69f9594c7e38b2021b1a5c0540a",
+          "weights/tensor-079.i64": "13b5d87d4745c41da540737e9877a65b142fc98825d076f897465567b46734df",
+          "weights/tensor-080.i64": "d77b888d5d184f98588be93c809dec14606b4b96bfaaed13b296c6b1b598d919",
+          "weights/tensor-081.i64": "1945e8cb138c233dbe445d4e95e2e5023f7366f2c0e94e550e4f7d519678f83d",
+          "weights/tensor-082.i64": "5ab6d83f9d67830ac2357e7a27390ef385513293c2d3e87e6b3c570472a3654a",
+          "weights/tensor-083.i64": "be06e460b1adc2a0bc4c86525a4dc35ab7701d655540dab746b2acd81237fd3b",
+          "weights/tensor-084.i64": "c9a984a83119858868569f0f809f39a8d899610086f7fee69e6d54b4a38f3daa",
+          "weights/tensor-085.i64": "684d4efd84bc1707b8028fbab725e58ce5dd8153f01d4c53a2f073357f20a2b4",
+          "weights/tensor-086.i64": "c4c794073d1a0001fb9c0f2edb5d8195065ae6453c855fa3ec07a0da6d7c5bd1",
+          "weights/tensor-087.i64": "b361befb4977ecb76fcc5fb214522767a9805e72d296a704ab3a2e2759dc6bfe",
+          "weights/tensor-088.i64": "20f069f32c58008f6afdb4880901b84d94c51df9bd30058a7e782047024e4cba",
+          "weights/tensor-089.i64": "125aaad417ffdb2efefca24da5a51ece1fd35438331a0bcd832c092b07290118",
+          "weights/tensor-090.i64": "62ba7d0c85a72c4d21ed1cd53b9bc18423973d90e45b91a46a1616c013f48805",
+          "weights/tensor-091.i64": "61e4ed197644cf4ba5c9a9d73ee4143e54a61ed55f0a0f360cfc9d17adfa4eb9",
+          "weights/tensor-092.i64": "7256fe79ccd697b64f9a90ad88687c059ba06cc8d6232e4a857430067dd17ac9",
+          "weights/tensor-093.i64": "41c8cf20d08fc6fba5f3e858be09eaeed648b3906f7c7cb94724e7306d6c999a",
+          "weights/tensor-094.i64": "7d205a2a78fd3b2f9de8c532628c81ed8f8cd046576a6f377c0e0294bb84fe80",
+          "weights/tensor-095.i64": "46254a3d0fd75da1108d7a009df60472ed3a5d7483eff98a80134ec21f57e42d",
+          "weights/tensor-096.i64": "2327a75f85da913d58cdba67a92e4245f9d1095fd518c27690207fdb1131d5c7",
+          "weights/tensor-097.i64": "7b2cd9470b56adbb35d8da0279e16cfe62ddab765f746a657d31bf8378e7a509",
+          "weights/tensor-098.i64": "5961d9d6406af0310d4c974c00a2b11c1b1add6f955b294d14467224a437711e",
+          "weights/tensor-099.i64": "5c20780098c4d4086d8ed6f381452581608c98bbdd5b09dacd1205d82f2bc83f",
+          "weights/tensor-100.i64": "45afb1c410085415df8a526c6ae1749b492a339fa501348d6410b25d32ebee36",
+          "weights/tensor-101.i64": "71c8f683cb7819921fe33b0fad26a613b83c912927f03a5cb30f86493c4723d1",
+          "weights/tensor-102.i64": "b6f5112fb88da96c2039a6f4c62781f8baa0b470b6f9f367cae2d2e24b204984",
+          "weights/tensor-103.i64": "7ac742a1862a05f33ae45c8da062692323ce83add69cf9a081f33ea2e5595ca5",
+          "weights/tensor-104.i64": "2068b6ee7634d5808223003ad72ee6e7021cb816169e024f67980d0edf1ce78b",
+          "weights/tensor-105.i64": "0696dcf2fcb11910ef90d12c0fd107da98bf0c441206301a25908d1bbc7b77a4",
+          "weights/tensor-106.i64": "553f073257adf414c4fc1c4db88bb51d1ccacc366b53405627b6da516ffd04a4",
+          "weights/tensor-107.i64": "960548428d2a6eddb9196f9255498bdae889ea17324118bc4751d44ba6a536ee",
+          "weights/tensor-108.i64": "2e1e8a9fe958d40cd5a1be02eb46e96c580fb26c125ae43355cbe1c7c073e212",
+          "weights/tensor-109.i64": "10ae3d7c3c2b7721dfd3aa943810daaee29687dc6f6685c662187680c6f83ec7",
+          "weights/tensor-110.i64": "1d2c1a2cc7640f2b9c417af883b269d2b4da65bac8fd1272b1aff13cc6601c79",
+          "weights/tensor-111.i64": "41d3bbcd3412f52450a12f9d3ca2166a75276bfa91c02e93b6874f25414d9382",
+          "weights/tensor-112.i64": "ca04096d8a02fac3c1eaaf3c087d889b5efa4d6febf45ad44b62cfad5c26e818",
+          "weights/tensor-113.i64": "74a46be9bd14f938cbfc77e6e3ae533125d6474c0c566d55ba901301982bae51",
+          "weights/tensor-114.i64": "5e2977a9b67b925ec26d49acbd9471b71e89d597d8cbe44d30916658cf343f6b",
+          "weights/tensor-115.i64": "d832d11a9a7f67e45f41af1f8ae98ad0a2e990d97ccf2b67665305e24c660756",
+          "weights/tensor-116.i64": "74d34d65a8636f9cb0a0a9cee5a2b337a943514e9c3bfb61d55ab84b78743997",
+          "weights/tensor-117.i64": "3aaa12b9978ece68f14caaa666d521308159d596cc848d96d475692a1ca5b6ab",
+          "weights/tensor-118.i64": "fe13fff864bd6bda7f75fa304951f726b3c5e48dd339ef2963ec7ce03a1ff350",
+          "weights/tensor-119.i64": "8075bdfcb3df7a82ae7a8f5d0887cf89824a7e115a9c046ec050ae8a11332e00",
+          "weights/tensor-120.i64": "b28a71cbd86d7c368435317a4ff9db4195acf86d1498c75330ec1aa34bbfba59",
+          "weights/tensor-121.i64": "8e1f7152c9cd8ebf55aa1712a5d6f90be77b445fb850702eeb6974e8440869c6",
+          "weights/tensor-122.i64": "060c210acecbff57574d26d2674870871be6a34aa56fd88fffeba5f63dccb38b",
+          "weights/tensor-123.i64": "6335a13a40697501f9cfd3bd0a939bf351d7485df3a5370a6cee64b596e520df",
+          "weights/tensor-124.i64": "a6ff8b1eb882719725dfa533d1c4f525ccc422c9836bfc4bfc7a01915b4afa5b",
+          "weights/tensor-125.i64": "3461518ee58b0c9b161a4910190777a9e14924d3d348a3d2c5824f4ee3d7f9e4",
+          "weights/tensor-126.i64": "0ee6e5a2b57a5cc33e08c45117e67870401af23e9b9dfeff4f03558a08c6c024",
+          "weights/tensor-127.i64": "2eeabe0ed2d7b4f891abc0e8e902fb3c2ecc9cbb70396c76c771ccaf584357b9",
+          "weights/tensor-128.i64": "aa77cf5a7c22b236a22ad8ffb1136bdd51f3cfd1cab4184f56b96aa6795e5361",
+          "weights/tensor-129.i64": "a9ba1ce43b60c0fd263352a6416bb8f464836c69caa5ababa020c216fc892681",
+          "weights/tensor-130.i64": "a8e47574d8f7cd6aa448a6e19118b2b1709e82f64af077c1f811b66ea93b2f34",
+          "weights/tensor-131.i64": "d07a5a788a2ebbff74bf7fb25a8534b94c44b0826366da5c63752ada029ab9dd",
+          "weights/tensor-132.i64": "cb9a8a9bd212cd051ee40fb1aba1972e99038a46a75bc969e4ec8ed573c5496a",
+          "weights/tensor-133.i64": "f87f2ae1275402a192383af5a0b03a7e679eecbee6d9ff77a6fedce5ac4f77e8",
+          "weights/tensor-134.i64": "374eba5622a7f905da3a57d05c132ea4491b21249c0072372d3a626630f3ed89",
+          "weights/tensor-135.i64": "3e17eda7710eeed6fe9bbc87faecc0ce02caa9d3a8fbe69b1803a8af905f99dc",
+          "weights/tensor-136.i64": "b3320917c68563f22e45cf5889d420a265e87381d5969ce66ba6d0ca8bae8126",
+          "weights/tensor-137.i64": "ad396cafd04263d7ee3c818a1fa7f15912e69e62c35377831c3ec5b813aae80c",
+          "weights/tensor-138.i64": "c433f7826f540f110f1064ebf905f5739c0ebc8af9ab4094ad3aa21e74968b4e",
+          "weights/tensor-139.i64": "2dd90a494a802de7c1ba69eb2768a5632009d96457a63560acd277309fadd909",
+          "weights/tensor-140.i64": "2e3a204c2fd811c6d94ba81eca3a93f4b3fff4b14f970587a777a93a2ff9f6e1",
+          "weights/tensor-141.i64": "5fd10d365c407e162c7764a029590e9bbade84737f782ee10a60a3df5350876b",
+          "weights/tensor-142.i64": "38286dab4b755b03d5df8874b7189372b6efcf2271b2e0a932a4bc4c9d464414",
+          "weights/tensor-143.i64": "95eb33217dd634d267c9ce9456b4eb37eacb229232fb5ee329b554e40f23ec4d",
+          "weights/tensor-144.i64": "ea6b05711d5d7833417f0a7c709135ca0271cb15b89b39d9a0e2ce86b2b0d45d",
+          "weights/tensor-145.i64": "049c0a895fa3329aa1f1ff43b7826272545da3260f7fb929dceb75094ca29d14",
+          "weights/tensor-146.i64": "ab55a49adcfad3acaa97f81a45d5900b32420ee2d10c5ab95c7c92895ab55135",
+          "weights/tensor-147.i64": "e9199b3f00ca86863ea9d26cdbec4485914c00cd79f74589a8a1f860201b360e",
+          "weights/tensor-148.i64": "3e72b65a8894daa84fe70423301dbd375cbd810a755700a01673c5cd3694a427",
+          "weights/tensor-149.i64": "5b6eb365874b515fb095b78673d052e1073eda2f5fc7557c564b0f56260cf827",
+          "weights/tensor-150.i64": "85eaa0c878766df7141851d37d0c9f7c2bb52498484ae2ebcde74641d54f5bf7",
+          "weights/tensor-151.i64": "f2da6fd49fd011b8191247949a7ff76a015529eb3a831d6b7a3a1a7e2d227d19",
+          "weights/tensor-152.i64": "54840d6d3ba1fa585e049eb941323d6993c546bd4a5e219b05b229b317089be7",
+          "weights/tensor-153.i64": "8f24895ef027c62d3f72f4064b7b3860e5b30ee4c83c89eab78b6398d16bfa26",
+          "weights/tensor-154.i64": "715250d7227b7eec854c77a7f4b143086c2d27d061b4bdc2d1c83c88ca8f6549",
+          "weights/tensor-155.i64": "ef3d5ba7c6e7865a5e7e77bcf1c02ef6807f1e9689445d3d4a8e539e2a81fe2e",
+          "weights/tensor-156.i64": "7aeef9e3fdf773f97f3367c35d01f9649e82e6fee2000ff8b0533d292cbf8bfb",
+          "weights/tensor-157.i64": "d81ceebef261f444a34286c5f82b5bdbd3960c87cfdbb9ee1ffb0bb2d633f040",
+          "weights/tensor-158.i64": "d03724b6280a6dd8bfdfd38bb2ba28b0eceea9fa39c0ff48ce4d368df85a9ec3",
+          "weights/tensor-159.i64": "29c4b2a009924cb6884b2f51287bf7a945d88716924bf3a3d0382f6561ca19d5",
+          "weights/tensor-160.i64": "c361c2062630ab5387e76c59d3cb5bff667587f74615556726cf3a53a8c428bc",
+          "weights/tensor-161.i64": "a0979fe0512a50da906adbbc9ec10a93a26e2a44b4f773718efa2a5f00f2d0ec",
+          "weights/tensor-162.i64": "0b7b4500dff0258b7aa276b88a306de173a95b568f24f28d22ca17dd946cedd2",
+          "weights/tensor-163.i64": "4c4f8960ff723b54115afd120ca1409e167ae20df6f67b9b0b4d0512ddd4f502",
+          "weights/tensor-164.i64": "5afc1c31a7cc6cfc97b35154c0e08cf3a3b8e91dbad0d92931b2971085c324d9",
+          "weights/tensor-165.i64": "71cd428263cb3a7c512cbff5c14ea6451005e3c12683480432a033ee9864dcb8",
+          "weights/tensor-166.i64": "01c9dcae38441aba21902713d316546d6a7972699ff04842e05a9e1a84b56d8b",
+          "weights/tensor-167.i64": "a227468b64a79df685a9aa7a9a23f9db3914391b365f859e23abccb0359cdef0",
+          "weights/tensor-168.i64": "eb30b48e993fa43e3aba5c18201ab8898589e2a6750826ecfa3433368127fe43",
+          "weights/tensor-169.i64": "5fe017e28ebed52de3cbb4d437acc93ea5221bdb179681a2000464dd79f0359e",
+          "weights/tensor-170.i64": "2bdfe1c16f9ec8d57b69a6cc221942b95d4571349a37941ee9721a8f52997ec3",
+          "weights/tensor-171.i64": "4ce9c039d34faccd58dcf51c31e7b198c5130691a1847e9797b2ee92caa34733",
+          "weights/tensor-172.i64": "88fcfa4f388573dff5e86cf78f5a10e0af21f2abb01a09d390dde1317640f64b",
+          "weights/tensor-173.i64": "3708b6aeb0ba8ee3a35b7b9fe60680dc5279e832163744ae02815bb749910c23",
+          "weights/tensor-174.i64": "5fa7a8665eabcde2969b23b82fe9f01b97439578e02bd43fa42cb9c62cd2b187",
+          "weights/tensor-175.i64": "54855d378c64c833e03c46529bc98bfec2b1d77aedd898b46417c878e8f7f4ff",
+          "weights/tensor-176.i64": "7b0028355732a48acd8b23a0bbf709e2eceff7f82667636d52dd7f6358a53652",
+          "weights/tensor-177.i64": "e5b36af64c35d2c616f80a93cfaef13122cfe253acead99244b548facf8cbc65",
+          "weights/tensor-178.i64": "3373ea584c07bde1bb462c091213c09e5af1f2ab5d53ed234e93d70dfce9ac37",
+          "weights/tensor-179.i64": "e3fd31b3a867f85a8cd79eb47e4c46af0ef16ff3f467c9cb2d799796eb7a55ce",
+          "weights/tensor-180.i64": "004e0f35c3c0143c12937abdec9d95f4484563a61a93ca8915b23add5198f3c6",
+          "weights/tensor-181.i64": "cb690af9bc9d4b181f703145cc2f9e86fb111c3fb1a645b6c4566b8413dfbaa0",
+          "weights/tensor-182.i64": "054dbd2a9deecf14d41e217edfc313ff9f200bb9b0ca101774df0f3cf0d2596c",
+          "weights/tensor-183.i64": "4ff331086e6467a2fc4c13bc1e704c5987512787efa3c39667b5f6c567d9f97b",
+          "weights/tensor-184.i64": "bfe28bf137eaf32481fb95285c03df859fd5a29badf6fd336f06f35f60415c4b",
+          "weights/tensor-185.i64": "75dc948ac9f8e4fdf6c5ce9088dce48bcaf1f9dae0824fe5c6e252376c0fd095",
+          "weights/tensor-186.i64": "037d302094ca33e3af21143740512f69b7310bf28aaed36842a7f0f0ac58e951",
+          "weights/tensor-187.i64": "5a4ec0392082fb74c807f7e57656ad340ae8ad1160e92936a7409e548b295752",
+          "weights/tensor-188.i64": "365f9a0389e8412f820fb50c2db478cc9e0524f5cfb81ace44de775a2d6eb253",
+          "weights/tensor-189.i64": "598736b30d48b5c47173c109527e7ba3b7c7526c297307d33e354a6b0f9d1114",
+          "weights/tensor-190.i64": "298543a08fdb2a107597a040060916f064446be24f73854115aeabd9b2f3990a",
+          "weights/tensor-191.i64": "ca8e2fd19f00a02740abdca864023a49ff30c3bf9f7ccf639b25fb30321e99c0",
+          "weights/tensor-192.i64": "7fde332cf0d8dc2eef2a7170c9f0662ed259f56ad596f614b612e9b369e8a38f",
+          "weights/tensor-193.i64": "311f8a2a16a7c44d01a462c2236d189859b20364db301f7064fe5148a5b143c0",
+          "weights/tensor-194.i64": "fec0db1940875272fadc1bc7e549936e664b451bc8c1e9228fd4b578a9cc8251",
+          "weights/tensor-195.i64": "5730daa6f809e33efc181cfb2c6bb1be949af2cff3699e0214f842dad46db710",
+          "weights/tensor-196.i64": "28306afb0ec92fd67eeb8c586638a9850bb48b95f501efe3e26f97de28c6e6fd",
+          "weights/tensor-197.i64": "c0c9af2d952467760e88ff217b78baf4e9dd99b51c02e2bfd06e331259ae2ff5",
+          "weights/tensor-198.i64": "1da20846260067d5bfec73ac1aff8ccb1add945583c910b802d7a7af26006d72",
+          "weights/tensor-199.i64": "1e3e9e1fc8c71fc94a6a5fa3da404a4c892738e126b60cd899d95c3da5d89db0",
+          "weights/tensor-200.i64": "281ba18067f692dbd6c0ecd2644f8c454127dcec933a150b7be1bdcdb9cb2c2c",
+          "weights/tensor-201.i64": "2a251dbceee3b45279d86f59242f229edfd1c372fe3195e24cde58df257e208d",
+          "weights/tensor-202.i64": "c8b3683b2dd495d859d34d5d5e2f3a177534a1a543eed65a89efc2017c7a9b8c",
+          "weights/tensor-203.i64": "f104a2acb6c44d5a325df225c23019b07720c791074794525b85877dc29d533b",
+          "weights/tensor-204.i64": "5239d9a2d4920ef1da6b914a1440a6c0e94318b48362067d85d0dfb52c8106c6",
+          "weights/tensor-205.i64": "a7ca73c1ca3c04f971cc4f5cae3c34be49135217eeb7519ed1431f8497b1325f",
+          "weights/tensor-206.i64": "d4f4889258d46a8858746fe8de67276d6ff2d3b80aad45f7e4acd588b4eb1be4",
+          "weights/tensor-207.i64": "b57a9bef3a8d50b2aa13ada795cd83ec053e4bbecaa2a2abc0f349aac5af50ef",
+          "weights/tensor-208.i64": "b93dffabe04641cbf76d46fcc87a41b49fe7e380faa360f74f6590948fc0bb29",
+          "weights/tensor-209.i64": "e9b1a17b0ae033ad594339411c31b2c5ab41d8c4e6a589f02bafc9c62e829267",
+          "weights/tensor-210.i64": "47e5ccdf106c7a759d3cced9b8ee242688f69964b4ecdddece91784d140600ea",
+          "weights/tensor-211.i64": "b053c15eb8d3f59fcf1310de408e485c63bf9663795776c673c2fabd4a98e85f",
+          "weights/tensor-212.i64": "2eb498d6cb3a111e12345463b409499c66d374d97ffc04c845c7ccbae59ac65b",
+          "weights/tensor-213.i64": "4cec4349b283576a131ff2e7b13a8df2ad55a0e275fa1b699b288a5bc4c24435",
+          "weights/tensor-214.i64": "8189ab410a87581f4f8f7491c9fcd879563cc9386372f8046aafb6a6a58d7546",
+          "weights/tensor-215.i64": "c0ff48d9e1ad927a1ae54f7ffaea5ef502bf25fd8206714cfdf237e03e21a80a",
+          "weights/tensor-216.i64": "d19ce60c843906bade553d9872d451106511eeaf14647df4cfc6f6148448d11a",
+          "weights/tensor-217.i64": "25acddcb077aa5eb098f78785ccf1a5e6e28651d953c279a88cd9c5bf44e28e0",
+          "weights/tensor-218.i64": "38091e4625ec9393b292085f7f88b58031d0c8d46bf28f722b2b466569b4801b",
+          "weights/tensor-219.i64": "ce2526df761bbb07d0d8df59d96dd33fa7213202fdf0e8ec834421b1cd5723cd",
+          "weights/tensor-220.i64": "b01ce600a4d99e67d2a21278679d71cb4f5aa97a4a650002ccc20575d3db996c",
+          "weights/tensor-221.i64": "7debfcb625d8f8a06297cf0790bb63c6078c6153d54901538c3449d928927431",
+          "weights/tensor-222.i64": "332a32cb51d7e4128d7bd4f4bb610e2694742a8b8afe6e8d079c76caf61423ff",
+          "weights/tensor-223.i64": "e79a3eec46109ceaae94be60f59c0ea883e9f6c40ff440934c8e6e17d7272192",
+          "weights/tensor-224.i64": "f66d211beb8d74f9d2d631d86cd78cdab0d27f7f6049bf8a5db03b3d247c3d5e",
+          "weights/tensor-225.i64": "e53cef9fce960e3dcf574274902e6298227c66e964a5ec10992eea3cbede44ee",
+          "weights/tensor-226.i64": "ef311ca1d8719d9c83bd7a8882b7fd84a23b5be42813184e27d84a5885c319f8",
+          "weights/tensor-227.i64": "48719935f3f4fe038a099c76cf16695c33e018e582e6ea0559b7a9de8cf85b4a",
+          "weights/tensor-228.i64": "cf6e2a82c4f3ceb57ec55c99bcc5b09d59c8b2f93bc6d2afb21aa4b4f0be2509",
+          "weights/tensor-229.i64": "9ebdb8a778932d0edc8462a81a45391ea4f1a4a3d4550d50e36bf925464e6329",
+          "weights/tensor-230.i64": "e9f1c905b43b6289eac28fe713864e6151c3192f8f1612a66a5e6dc19e816639",
+          "weights/tensor-231.i64": "4601f0177db9192ae51c9a5edaf2dd3813926c771e448c2aff217e727807a060",
+          "weights/tensor-232.i64": "44cb40004658e265c805bc41cfb7eb7c47975d7c074eb1c5e11b8740ba451041",
+          "weights/tensor-233.i64": "16aa7c02bee5a3ae0f579284ea2fd679c59451663a4faf8b4c4640acc32f87db",
+          "weights/tensor-234.i64": "420ec234fffb7087b791505a3687a5b7db95dba36782c1882ba2e09d33a1750b",
+          "weights/tensor-235.i64": "8f3a103fc0d04725671da96f6922ef29a5bf19d5410d8b8c028b0472cc6ca1ba",
+          "weights/tensor-236.i64": "32af4113681bbda5bbe513068e94baad91c3cd9efff1456d0a292320d33c5f14",
+          "weights/tensor-237.i64": "48f5295d84fe79e0730ab523af9433199038d5705aeddcb3c071e0ae093bb6b7",
+          "weights/tensor-238.i64": "9d5efebfcd8e642ab8fc9607c9507610e53ba97532f0c72a7abf47b644413a93",
+          "weights/tensor-239.i64": "80b65c295a48258f3e92730676f16f043b7a58266a2448756a1064ac1da3c5d2",
+          "weights/tensor-240.i64": "7b8f8e6c8e3b0ec148a53e11bb3756b6ff1965723d065007c1de4984811a91c4",
+          "weights/tensor-241.i64": "b0e5d406c9a77e85cddcc3fed600b69d5f189a15e8246d66fe1bacb8ae0325c3",
+          "weights/tensor-242.i64": "bcc4d2c5b5f284ed16df7ba7554ea8cacdb56fdcc86bf2ff95960f5f3bf5cf10",
+          "weights/tensor-243.i64": "96adb4d52ab4abc786f557629a444a4d4f7423f49080b36777b8095e1bb92b7c",
+          "weights/tensor-244.i64": "de91f49ab7858647cc8cb9976f1a38020efbbcb09f6bfee376ef2e8c7810e04e",
+          "weights/tensor-245.i64": "9ea592a83297bc533f119a0c1d7afd352536cbf8f0d0d3dfe9d0fba735a7a5a4",
+          "weights/tensor-246.i64": "a351f118c84d2a3e30209fcf89637996aea7f2af3b2e52df560776953f665bd0",
+          "weights/tensor-247.i64": "55e681b72dbf63dbb040cbe6a8842cb72419aa45af21b58311519a932d1ded61",
+          "weights/tensor-248.i64": "2af19aba136d4544537152a7d05c499dfdbf7cea76080333493c3238a83bf20b",
+          "weights/tensor-249.i64": "a7933678f74afc76d9d0865130e99601d6a56163e83c72f262e9b802caeca2f9",
+          "weights/tensor-250.i64": "c67473f7334c1f90331e755858a356cb2d2d14a38f11778ea24aeed2da8ca9e0",
+          "weights/tensor-251.i64": "3d154fb9d696e535593531d0b4044cd6235d0242d123e3f1bb6a0ce1fd9fb658",
+          "weights/tensor-252.i64": "7c065408f436e2ca0dc6d6e1c6209ac8ebf83d69945adde16df18aaeb6f523ac",
+          "weights/tensor-253.i64": "6a483ee54958225972b8f7c09e09f33b51cecc5e9bd9fa8797eaba04358fa0d3",
+          "weights/tensor-254.i64": "360311f52fbe6bde235910c3ff5484a991f61009d118a11856c8979918bd1ac7",
+          "weights/tensor-255.i64": "1ea074c65bf522618a15374e48c32288867316e1e523a8d2682f98cc009d67f7",
+          "weights/tensor-256.i64": "dc5081632f648cdc95e5e77ec4ea6a5d591d90f4c67a971e5d5bda075e7fbcd5",
+          "weights/tensor-257.i64": "cb0c84a4d9ae5f51385b57cf4ab61c3b2a87a1731936772ed49040e080ec39c9",
+          "weights/tensor-258.i64": "73239032ddaf208f8be29de1822f3f9c7455376f82bb3cedc599962673f0e4d6",
+          "weights/tensor-259.i64": "c5e5db5e330075c7eb0f505451d20080516112b67b06f92e2ff41bfacba6823c",
+          "weights/tensor-260.i64": "3a3aa13a19f6c4ed3844ed1c578b8ec3b66bc5b5ad5d35536dda70e2c963807e",
+          "weights/tensor-261.i64": "afc0f878ce3709e741e794409a7623d5f4c9506be68290b55d3ee148af242fb4",
+          "weights/tensor-262.i64": "5c76ed0600408dea2c6f690ba88a387a4efefdecdc6f104c95414a0dd90c8352",
+          "weights/tensor-263.i64": "c474c7c67d47567effae0983729f412f3bc4a1e15f77a32cdcaec46f1b34213e",
+          "weights/tensor-264.i64": "a6708212a08cdad7ff4de294872caebbd67d0d7ac5b7dcd2102cbb0008bd4eb3",
+          "weights/tensor-265.i64": "153b2f4567dd28f4247b2cff428b62f2d8a62fb025b246e655fe7333cb035f25",
+          "weights/tensor-266.i64": "fb90c4f902227ce005a4ccf7624135d2cd7495150fd5dd64af40692b18dd80be",
+          "weights/tensor-267.i64": "cae95e2a8ae784e9e6b1271d02ebb809dfca677aee53d775c2ef88937421c0aa",
+          "weights/tensor-268.i64": "158113f6d17daf918ae3f1dce2917ed871402775f62c1d96daecc4a0354f6062",
+          "weights/tensor-269.i64": "ea2368cd6dade25740cfb6716f5149eeaa131a1fa0bc366883f28fe5f0e4f06e",
+          "weights/tensor-270.i64": "a2f323a625d174078e18b482a29ac4eec9b05adc8428941fad6048cc39f03320",
+          "weights/tensor-271.i64": "53475476f576eb3b3328ba47f0577f54b6b2875753e7d77ffb6687b6f68ce9b4",
+          "weights/tensor-272.i64": "d3c9ea1c78b206374386d59e85033f41dff33e55138987c8ab5fd2068d7fcb9d",
+          "weights/tensor-273.i64": "94d60e1e3daf76b9961dceeea8b5d2c66b1d161492aeb3655fdbb1f769e39ec9",
+          "weights/tensor-274.i64": "3ba908779d9af9e1c1ef1740a553595aaa90fd8eeb228fdc3cfc80ec605ad89f",
+          "weights/tensor-275.i64": "a64a57e8ea4941c7ff3efa1642190bce86d4965791b8a5fc0067ee77ddf41863",
+          "weights/tensor-276.i64": "b47664831ed3ee2660b54efb98b5b1937080f5caf6c1b4a9c4d2a82db92b4f6a",
+          "weights/tensor-277.i64": "9ce44e243550f09befffee6c41beb17fbd04b3c45ea40c9e95d6c54a25770892",
+          "weights/tensor-278.i64": "c97fe837a17fcc42141617f9b2b6b96162df74a3c593c9909ffa4d4fe18f0c3d",
+          "weights/tensor-279.i64": "c26d810bb9d47adf86f34bdca6a798480cea54f2257a96c438fdc62e03bf3de1",
+          "weights/tensor-280.i64": "7ae007a9ccdd722cd8c26218d7c83e891d5fed3d7156edfd1e6c2eff75c199c0",
+          "weights/tensor-281.i64": "b206adb288c3cb556ecc6dc9ae1c846b837ba33c6e816ffc40cead1a3776060e",
+          "weights/tensor-282.i64": "1b083bd042ee65f3df2173cecb201b2b8fd75834dd123b96ccd461ef84d80cde",
+          "weights/tensor-283.i64": "e828491ba4ee4175a743458b0ea10b11ab127bb777d1cde09be07d28b9e6a582",
+          "weights/tensor-284.i64": "86a645cd6a917ede15c7736a870660f816ee2aa54ef5649f561cebab2cd7f1ed",
+          "weights/tensor-285.i64": "e887fb2e5ea6ef2eaba5bdcefd0eadd51e303af8ca66dcbb19759547a18bccfb",
+          "weights/tensor-286.i64": "f96481e859e947c02539ad7bc827c66817e5d4b9dd4c4a44b660939756c284a0",
+          "weights/tensor-287.i64": "3fa9337a58036cb6dddf69e5ba1cfef788da001c0f7e3b3ddfe9fba72fcdfbbb",
+          "weights/tensor-288.i64": "45080a508c7edd69d3468acd8accfd5fe29c14016c61bbca35e71f3d687ca311",
+          "weights/tensor-289.i64": "fa1b133e2ca8383ff42b33a58ee915b7dc5905f22554b893944f3cbfc7eef005",
+          "weights/tensor-290.i64": "e9564ddddc9a07880b8383050b778707f796e8a7445dc356af94619e42cc5f02",
+          "weights/tensor-291.i64": "1d826e47a53fbe69b391a3dca0ad9a5a32c9ffdcdebe782d7072cabdf65896b2",
+          "weights/tensor-292.i64": "89cbfee026b34e4af3801c926ff91a48d40c7d62b2a27e1dcd11db8d445ef2e9",
+          "weights/tensor-293.i64": "c90d456ad3affe62b6f761789bd3741c3141e324d399b09ca4b042f00f9a0ce7",
+          "weights/tensor-294.i64": "3e8d8d711cfd11935191ad44a0187a6fa7720d4955ee2bca9841cbb32c7b943f",
+          "weights/tensor-295.i64": "783b9fa12fab9a94c15a93f274672c5ff2935273dad91a56ca71e83ab577f095",
+          "weights/tensor-296.i64": "8068465e3707ad8556de1ba938f552f6fae2c0021c6f1b92ae5838c4d134db4e",
+          "weights/tensor-297.i64": "b7cadf6457be7db85bbeb9e860f7a76f925992d0a9db2a0fe6403fcbb65b0f21",
+          "weights/tensor-298.i64": "c37035d972ce5cccadd67d9a1104226fe9a19fe085f4a73d1f1683d5a53cece4",
+          "weights/tensor-299.i64": "70c187406825a0db1c08047e69c0a7ee4117583db64ad0cdebfbd12e2d9e89b5",
+          "weights/tensor-300.i64": "408e261dcc137df06609ac2149d3d365082e40ffd674a86fac81b54dd7fbda2f",
+          "weights/tensor-301.i64": "6a8fc5cd7519dc4ecd25cc3dd84cba64560851dae30f40cd7a58481cce33a7a1",
+          "weights/tensor-302.i64": "3ada359d8a20bd0ada85a20e2b871307a05d8279a3b88109329fcbc8c18ac84d",
+          "weights/tensor-303.i64": "ac5a73d2c9cabee2c9a2d3ec5f1b9929f93fa5da65059cc8a72b5e437bd733b5",
+          "weights/tensor-304.i64": "a2d9ffcb076fa41f3f4c686950f5a4ffb250e4cdcfbf72d2dabcbcfc104831f2",
+          "weights/tensor-305.i64": "a519ad50523067947184cc9f3aa4c32cc9e1c62c91afe11e849932cedc0fd77b",
+          "weights/tensor-306.i64": "f131c95bbc68ce7cb48e3a3b3384a526a86d0b1bff0059c22c0559b2c5f64439",
+          "weights/tensor-307.i64": "6ac760dbf6be8ab348afecf3324c0e3eb337b8dca03493c68953912f9c40ecf5",
+          "weights/tensor-308.i64": "e95c62f690834414e4a242a16bf59cdb9eb4ffb05c8bb88adf7d9b8aa992fb05",
+          "weights/tensor-309.i64": "b690bfc230dfaa0a69e450fcdbddda1af9cf56b8990f508c829ea9617721119f",
+          "weights/tensor-310.i64": "e9e9dc9412d1611828e0a0594f2be282934b409de72f396e2f9e5c1b6e4a50a0",
+          "weights/tensor-311.i64": "72971722668683e4ae0a09cd07df79df7207da3f08dc1dfc6c7cbd209002cad6",
+          "weights/tensor-312.i64": "92450be480f0885b5e9ce6b8657fc93b36da11a545affc21722bf6fb8312a5ea",
+          "weights/tensor-313.i64": "dddfaa7e862d001269f4ced3a23125f2d9e0477867b081fffc85e0ee112b8058",
+          "weights/tensor-314.i64": "72ba2ce4f4731beccaa9ecf49b5056f6bf32f24bd6792f8b1dec3ab9fa79fe6b",
+          "weights/tensor-315.i64": "cd8decbad09601457b6211ce24a34b3478cb4db626e993d56e05bf18c34b42ed",
+          "weights/tensor-316.i64": "0d1bd668d282bea25b697f101d90c87c19deec0f1a29a6539312c75397ae3b2c",
+          "weights/tensor-317.i64": "0e0ec76135257d0f81558068eb8cb442b1b886403d4afb07a4540bd8d6dc97ce",
+          "weights/tensor-318.i64": "f7ac3a028a5bac5912c76ee6f1a1d9c7bfde272a75a1ac8b5cf2165e3c9d02fe",
+          "weights/tensor-319.i64": "7b6c443ff51545b999baadc5d7bc961e72d5c748b388937b1b059c3c4efef731",
+          "weights/tensor-320.i64": "9a875e8a76107ac18088d81867da5496e138ca2644fdccf4ba335d1b68b9bb25",
+          "weights/tensor-321.i64": "ed292abba666fb3c8e25854decf90443a176620088213bb91d98b0ed2708ea15",
+          "weights/tensor-322.i64": "bf7e2807be8508d523b8b78bb9ac43e79cacb53872aee4af100c729a00a5ca79",
+          "weights/tensor-323.i64": "e034e455e43adcf40e9b7600b2a69b227c07cdfc51387021caa221b3625cb204",
+          "weights/tensor-324.i64": "e41c99776591fa7902a2364bffc5bfede671cab77a6d09e4c16b5a6bd370825f",
+          "weights/tensor-325.i64": "f85fe22527e87021309ab80ceb87aed87fc1b1f21e1c94f078308fe80da1dcf7"
+        },
+        "port": 43269,
+        "started": "2026-12-03T02:48:52+0800",
+        "dealer_exit": 0,
+        "offline_s": 3038.9609564020066,
+        "key_server_B": 408736790520,
+        "key_client_B": 408450469936,
+        "online_started": "2026-12-03T03:39:31+0800",
+        "client_exit": 0,
+        "server_exit": 0,
+        "actual_steps": 5,
+        "input_sha256": "93d791dd13d7016db1e732f5db99ac550583838391b4a2a1f5719fb7ed1fec9e",
+        "output_sha256": "68d6b9903e960e6c26e0a2cddec20aece1dc4dde17698bcf69bcde598024611d",
+        "reference_sha256": "68d6b9903e960e6c26e0a2cddec20aece1dc4dde17698bcf69bcde598024611d",
+        "max_abs_lsb": 0,
+        "q24_full_output_equal": true,
+        "output_elements": 3072,
+        "authenticated_receipts_pass": true,
+        "key_streams": [
+          {
+            "logical_B": 408736790520,
+            "sha256": "de2557f22986d474a8c909feb0d2f890630d21631d1ee17466c6af91e444d9c2",
+            "archive_stored_B": 446894642022,
+            "archive_by_volume_B": {
+              "project": 78838827030,
+              "/tmp": 115706004183,
+              "/dev/shm": 252349810809
+            },
+            "archive_ssh_scratch_B": 0,
+            "scratch_transport": "authenticated SSH reverse tunnel to owner workstation",
+            "replayed_B": 408736790520,
+            "verified": true
+          },
+          {
+            "logical_B": 408450469936,
+            "sha256": "276b14966020cd03a0b0aaaccc20124797ce37a75a840a31071052118bb0aeba",
+            "archive_stored_B": 446894642022,
+            "archive_by_volume_B": {
+              "project": 78838827030,
+              "/tmp": 115706004183,
+              "/dev/shm": 252349810809
+            },
+            "archive_ssh_scratch_B": 0,
+            "scratch_transport": "authenticated SSH reverse tunnel to owner workstation",
+            "replayed_B": 408450469936,
+            "verified": true
+          }
+        ],
+        "server": {
+          "wall_ms": 3006513.496443,
+          "key_read_ms": 1292076,
+          "tx": 12238688520,
+          "rx": 11952343360,
+          "protocol_ms": 1714131.696
+        },
+        "client": {
+          "wall_ms": 3006513.518879,
+          "key_read_ms": 1432045,
+          "tx": 11952343360,
+          "rx": 12238688520,
+          "protocol_ms": 1573679.413
+        }
+      },
+      "signature": {
+        "checkpoint_sha256": "2c2363b063874da3c365d2a01f7dec2b8301161057a1836b0c5a2abbae9e3157",
+        "policy": [
+          {
+            "act_time_mlp": {
+              "silu": "s_gate"
+            },
+            "downs_0/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_0/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_0/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_0/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_0/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_1/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_1/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_1/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_1/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_1/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_3/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_3/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_3/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_3/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_3/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_3/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_3/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "downs_4/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_4/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_4/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_4/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_4/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_4/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_4/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "downs_6/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_6/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_6/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_6/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_6/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_7/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_7/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_7/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_7/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_7/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_9/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_9/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_9/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_9/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_9/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_10/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_10/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_10/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_10/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_10/act_out": {
+              "silu": "s_gate"
+            },
+            "mid_0/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "mid_0/act_in": {
+              "silu": "s_gate"
+            },
+            "mid_0/act_time": {
+              "silu": "s_gate"
+            },
+            "mid_0/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "mid_0/act_out": {
+              "silu": "s_gate"
+            },
+            "mid_0/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "mid_0/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "mid_1/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "mid_1/act_in": {
+              "silu": "s_gate"
+            },
+            "mid_1/act_time": {
+              "silu": "s_gate"
+            },
+            "mid_1/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "mid_1/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_0/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_0/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_0/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_0/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_0/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_1/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_1/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_1/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_1/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_1/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_2/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_2/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_2/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_2/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_2/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_4/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_4/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_4/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_4/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_4/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_5/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_5/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_5/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_5/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_5/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_6/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_6/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_6/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_6/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_6/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_8/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_8/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_8/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_8/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_8/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_8/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_8/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "ups_9/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_9/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_9/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_9/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_9/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_9/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_9/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "ups_10/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_10/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_10/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_10/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_10/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_10/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_10/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "ups_12/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_12/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_12/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_12/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_12/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_13/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_13/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_13/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_13/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_13/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_14/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_14/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_14/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_14/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_14/act_out": {
+              "silu": "s_gate"
+            },
+            "out_norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "act_final": {
+              "silu": "s_gate"
+            }
+          },
+          {
+            "act_time_mlp": {
+              "silu": "s_gate"
+            },
+            "downs_0/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_0/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_0/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_0/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_0/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_1/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_1/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_1/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_1/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_1/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_3/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_3/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_3/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_3/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_3/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_3/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_3/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "downs_4/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_4/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_4/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_4/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_4/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_4/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_4/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "downs_6/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_6/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_6/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_6/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_6/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_7/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_7/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_7/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_7/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_7/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_9/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_9/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_9/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_9/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_9/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_10/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_10/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_10/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_10/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_10/act_out": {
+              "silu": "s_gate"
+            },
+            "mid_0/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "mid_0/act_in": {
+              "silu": "s_gate"
+            },
+            "mid_0/act_time": {
+              "silu": "s_gate"
+            },
+            "mid_0/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "mid_0/act_out": {
+              "silu": "s_gate"
+            },
+            "mid_0/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "mid_0/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "mid_1/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "mid_1/act_in": {
+              "silu": "s_gate"
+            },
+            "mid_1/act_time": {
+              "silu": "s_gate"
+            },
+            "mid_1/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "mid_1/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_0/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_0/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_0/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_0/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_0/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_1/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_1/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_1/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_1/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_1/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_2/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_2/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_2/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_2/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_2/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_4/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_4/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_4/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_4/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_4/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_5/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_5/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_5/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_5/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_5/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_6/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_6/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_6/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_6/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_6/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_8/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_8/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_8/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_8/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_8/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_8/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_8/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "ups_9/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_9/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_9/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_9/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_9/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_9/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_9/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "ups_10/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_10/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_10/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_10/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_10/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_10/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_10/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "ups_12/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_12/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_12/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_12/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_12/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_13/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_13/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_13/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_13/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_13/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_14/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_14/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_14/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_14/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_14/act_out": {
+              "silu": "s_gate"
+            },
+            "out_norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "act_final": {
+              "silu": "s_gate"
+            }
+          },
+          {
+            "act_time_mlp": {
+              "silu": "s_gate"
+            },
+            "downs_0/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_0/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_0/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_0/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_0/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_1/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_1/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_1/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_1/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_1/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_3/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_3/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_3/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_3/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_3/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_3/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_3/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "downs_4/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_4/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_4/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_4/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_4/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_4/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_4/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "downs_6/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_6/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_6/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_6/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_6/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_7/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_7/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_7/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_7/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_7/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_9/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_9/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_9/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_9/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_9/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_10/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_10/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_10/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_10/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_10/act_out": {
+              "silu": "s_gate"
+            },
+            "mid_0/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "mid_0/act_in": {
+              "silu": "s_gate"
+            },
+            "mid_0/act_time": {
+              "silu": "s_gate"
+            },
+            "mid_0/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "mid_0/act_out": {
+              "silu": "s_gate"
+            },
+            "mid_0/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "mid_0/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "mid_1/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "mid_1/act_in": {
+              "silu": "s_gate"
+            },
+            "mid_1/act_time": {
+              "silu": "s_gate"
+            },
+            "mid_1/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "mid_1/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_0/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_0/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_0/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_0/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_0/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_1/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_1/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_1/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_1/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_1/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_2/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_2/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_2/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_2/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_2/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_4/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_4/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_4/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_4/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_4/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_5/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_5/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_5/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_5/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_5/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_6/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_6/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_6/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_6/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_6/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_8/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_8/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_8/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_8/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_8/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_8/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_8/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "ups_9/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_9/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_9/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_9/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_9/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_9/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_9/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "ups_10/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_10/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_10/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_10/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_10/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_10/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_10/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "ups_12/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_12/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_12/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_12/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_12/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_13/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_13/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_13/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_13/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_13/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_14/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_14/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_14/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_14/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_14/act_out": {
+              "silu": "s_gate"
+            },
+            "out_norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "act_final": {
+              "silu": "s_gate"
+            }
+          },
+          {
+            "act_time_mlp": {
+              "silu": "s_gate"
+            },
+            "downs_0/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_0/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_0/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_0/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_0/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_1/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_1/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_1/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_1/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_1/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_3/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_3/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_3/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_3/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_3/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_3/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_3/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "downs_4/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_4/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_4/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_4/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_4/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_4/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_4/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "downs_6/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_6/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_6/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_6/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_6/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_7/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_7/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_7/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_7/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_7/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_9/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_9/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_9/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_9/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_9/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_10/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_10/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_10/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_10/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_10/act_out": {
+              "silu": "s_gate"
+            },
+            "mid_0/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "mid_0/act_in": {
+              "silu": "s_gate"
+            },
+            "mid_0/act_time": {
+              "silu": "s_gate"
+            },
+            "mid_0/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "mid_0/act_out": {
+              "silu": "s_gate"
+            },
+            "mid_0/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "mid_0/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "mid_1/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "mid_1/act_in": {
+              "silu": "s_gate"
+            },
+            "mid_1/act_time": {
+              "silu": "s_gate"
+            },
+            "mid_1/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "mid_1/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_0/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_0/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_0/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_0/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_0/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_1/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_1/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_1/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_1/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_1/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_2/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_2/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_2/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_2/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_2/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_4/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_4/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_4/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_4/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_4/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_5/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_5/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_5/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_5/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_5/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_6/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_6/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_6/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_6/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_6/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_8/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_8/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_8/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_8/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_8/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_8/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_8/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "ups_9/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_9/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_9/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_9/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_9/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_9/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_9/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "ups_10/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_10/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_10/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_10/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_10/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_10/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_10/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "ups_12/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_12/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_12/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_12/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_12/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_13/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_13/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_13/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_13/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_13/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_14/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_14/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_14/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_14/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_14/act_out": {
+              "silu": "s_gate"
+            },
+            "out_norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "act_final": {
+              "silu": "s_gate"
+            }
+          },
+          {
+            "act_time_mlp": {
+              "silu": "s_gate"
+            },
+            "downs_0/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_0/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_0/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_0/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_0/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_1/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_1/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_1/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_1/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_1/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_3/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_3/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_3/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_3/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_3/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_3/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_3/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "downs_4/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_4/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_4/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_4/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_4/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_4/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_4/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "downs_6/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_6/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_6/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_6/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_6/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_7/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_7/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_7/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_7/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_7/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_9/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_9/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_9/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_9/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_9/act_out": {
+              "silu": "s_gate"
+            },
+            "downs_10/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_10/act_in": {
+              "silu": "s_gate"
+            },
+            "downs_10/act_time": {
+              "silu": "s_gate"
+            },
+            "downs_10/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "downs_10/act_out": {
+              "silu": "s_gate"
+            },
+            "mid_0/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "mid_0/act_in": {
+              "silu": "s_gate"
+            },
+            "mid_0/act_time": {
+              "silu": "s_gate"
+            },
+            "mid_0/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "mid_0/act_out": {
+              "silu": "s_gate"
+            },
+            "mid_0/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "mid_0/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "mid_1/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "mid_1/act_in": {
+              "silu": "s_gate"
+            },
+            "mid_1/act_time": {
+              "silu": "s_gate"
+            },
+            "mid_1/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "mid_1/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_0/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_0/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_0/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_0/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_0/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_1/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_1/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_1/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_1/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_1/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_2/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_2/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_2/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_2/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_2/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_4/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_4/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_4/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_4/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_4/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_5/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_5/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_5/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_5/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_5/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_6/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_6/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_6/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_6/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_6/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_8/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_8/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_8/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_8/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_8/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_8/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_8/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "ups_9/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_9/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_9/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_9/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_9/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_9/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_9/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "ups_10/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_10/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_10/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_10/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_10/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_10/AttentionBlock_0/norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_10/AttentionBlock_0/softmax": {
+              "exp": "e_pow4",
+              "recip": "r_secant"
+            },
+            "ups_12/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_12/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_12/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_12/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_12/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_13/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_13/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_13/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_13/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_13/act_out": {
+              "silu": "s_gate"
+            },
+            "ups_14/GroupNorm_0/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_14/act_in": {
+              "silu": "s_gate"
+            },
+            "ups_14/act_time": {
+              "silu": "s_gate"
+            },
+            "ups_14/GroupNorm_1/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "ups_14/act_out": {
+              "silu": "s_gate"
+            },
+            "out_norm/groupnorm": {
+              "norm": "g_quadratic"
+            },
+            "act_final": {
+              "silu": "s_gate"
+            }
+          }
+        ],
+        "seed": 20260304
+      }
+    }
+  ],
+  "repetitions": 1,
+  "aggregation": "single_observation",
+  "all_outputs_q24_equal": true
+}

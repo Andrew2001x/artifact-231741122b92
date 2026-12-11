@@ -1,0 +1,80 @@
+{
+  "leave_one_anchor_out": [
+    {
+      "resource": "online_s",
+      "heldout": 0,
+      "predicted": 3614.787437896826,
+      "measured": 4443.351431458,
+      "relative_error": 0.18647275740899402
+    },
+    {
+      "resource": "online_s",
+      "heldout": 1,
+      "predicted": 3587.4709304268254,
+      "measured": 3006.513518879,
+      "relative_error": 0.1932329284068676
+    },
+    {
+      "resource": "online_s",
+      "heldout": 2,
+      "predicted": -364.72818123330126,
+      "measured": 1579.3251193170001,
+      "relative_error": 1.230939264355545
+    },
+    {
+      "resource": "offline_s",
+      "heldout": 0,
+      "predicted": 3683.975528640166,
+      "measured": 5118.102839161002,
+      "relative_error": 0.280206817953648
+    },
+    {
+      "resource": "offline_s",
+      "heldout": 1,
+      "predicted": 4071.346618264459,
+      "measured": 3038.9609564020066,
+      "relative_error": 0.3397166586453123
+    },
+    {
+      "resource": "offline_s",
+      "heldout": 2,
+      "predicted": -2303.9659616963463,
+      "measured": 1381.4186072460143,
+      "relative_error": 2.667826066343145
+    }
+  ],
+  "mean_relative_error": 0.8163990821855854,
+  "max_relative_error": 2.667826066343145,
+  "fitted_policy": "cheap",
+  "predicted": [
+    1570.5280171049972,
+    18532579880.0,
+    44024.0,
+    1343.6023622803345,
+    513130597416.0
+  ],
+  "measured": [
+    1579.3251193170001,
+    18532657160.0,
+    48164.0,
+    1381.4186072460143,
+    513130597416.0
+  ],
+  "fitted_relative_error": [
+    0.005570165448775617,
+    4.169936309338169e-06,
+    0.0859563159206046,
+    0.02737493527835847,
+    0.0
+  ],
+  "independent_resource_lower_bounds": {
+    "online_s": 1570.3345374489797,
+    "comm_B": 18531817480.0,
+    "endpoint_calls": 39554.0,
+    "offline_s": 1342.386103159759,
+    "key_B": 512912465576.0
+  },
+  "lower_bound_scope": "separate resource minima are necessary conditions, not a common feasible architecture",
+  "timing_proxy_reliable": false,
+  "budget_acceptance": "only complete measured requests decide feasibility"
+}

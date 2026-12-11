@@ -1,0 +1,1237 @@
+{
+  "checkpoint_step": 50000,
+  "parameter_leaves": 326,
+  "parameter_elements": 35796227,
+  "residual_blocks": 22,
+  "attention_blocks": 6,
+  "checkpoint_sha256": "2c2363b063874da3c365d2a01f7dec2b8301161057a1836b0c5a2abbae9e3157",
+  "dataset": "cifar10",
+  "image_shape": [
+    32,
+    32,
+    3
+  ],
+  "diffusion_schedule_sha256": "c1c1092b9cc6ee689d8727e08ad582c00f6420509f9db3ff7666e3177e0c48ac",
+  "unet_source_sha256": "3b54d79e1a060502aedce176c1fb603c4252b0d71dbb734827557d5e5540faa1",
+  "actual_timesteps": [
+    801,
+    601,
+    401,
+    201,
+    1
+  ],
+  "teacher_calls_per_step": 1,
+  "adapter_parity_batch": 32,
+  "adapter_rmse": 0.0,
+  "adapter_max_abs": 0.0,
+  "activation_capture_max_abs_difference": 0.0002770423889160156,
+  "calibration_images": 500,
+  "groupnorm_epsilon": 1e-05,
+  "events": {
+    "act_time_mlp": {
+      "family": "silu",
+      "shape": [
+        20,
+        512
+      ],
+      "stage": "boundary"
+    },
+    "downs_0/GroupNorm_0/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        32,
+        32,
+        128
+      ],
+      "stage": "encoder"
+    },
+    "downs_0/act_in": {
+      "family": "silu",
+      "shape": [
+        20,
+        32,
+        32,
+        128
+      ],
+      "stage": "encoder"
+    },
+    "downs_0/act_time": {
+      "family": "silu",
+      "shape": [
+        20,
+        512
+      ],
+      "stage": "encoder"
+    },
+    "downs_0/GroupNorm_1/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        32,
+        32,
+        128
+      ],
+      "stage": "encoder"
+    },
+    "downs_0/act_out": {
+      "family": "silu",
+      "shape": [
+        20,
+        32,
+        32,
+        128
+      ],
+      "stage": "encoder"
+    },
+    "downs_1/GroupNorm_0/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        32,
+        32,
+        128
+      ],
+      "stage": "encoder"
+    },
+    "downs_1/act_in": {
+      "family": "silu",
+      "shape": [
+        20,
+        32,
+        32,
+        128
+      ],
+      "stage": "encoder"
+    },
+    "downs_1/act_time": {
+      "family": "silu",
+      "shape": [
+        20,
+        512
+      ],
+      "stage": "encoder"
+    },
+    "downs_1/GroupNorm_1/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        32,
+        32,
+        128
+      ],
+      "stage": "encoder"
+    },
+    "downs_1/act_out": {
+      "family": "silu",
+      "shape": [
+        20,
+        32,
+        32,
+        128
+      ],
+      "stage": "encoder"
+    },
+    "downs_3/GroupNorm_0/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        16,
+        16,
+        128
+      ],
+      "stage": "encoder"
+    },
+    "downs_3/act_in": {
+      "family": "silu",
+      "shape": [
+        20,
+        16,
+        16,
+        128
+      ],
+      "stage": "encoder"
+    },
+    "downs_3/act_time": {
+      "family": "silu",
+      "shape": [
+        20,
+        512
+      ],
+      "stage": "encoder"
+    },
+    "downs_3/GroupNorm_1/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        16,
+        16,
+        256
+      ],
+      "stage": "encoder"
+    },
+    "downs_3/act_out": {
+      "family": "silu",
+      "shape": [
+        20,
+        16,
+        16,
+        256
+      ],
+      "stage": "encoder"
+    },
+    "downs_3/AttentionBlock_0/norm/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        16,
+        16,
+        256
+      ],
+      "stage": "encoder"
+    },
+    "downs_3/AttentionBlock_0/softmax": {
+      "family": "softmax",
+      "shape": [
+        20,
+        256,
+        256
+      ],
+      "stage": "encoder"
+    },
+    "downs_4/GroupNorm_0/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        16,
+        16,
+        256
+      ],
+      "stage": "encoder"
+    },
+    "downs_4/act_in": {
+      "family": "silu",
+      "shape": [
+        20,
+        16,
+        16,
+        256
+      ],
+      "stage": "encoder"
+    },
+    "downs_4/act_time": {
+      "family": "silu",
+      "shape": [
+        20,
+        512
+      ],
+      "stage": "encoder"
+    },
+    "downs_4/GroupNorm_1/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        16,
+        16,
+        256
+      ],
+      "stage": "encoder"
+    },
+    "downs_4/act_out": {
+      "family": "silu",
+      "shape": [
+        20,
+        16,
+        16,
+        256
+      ],
+      "stage": "encoder"
+    },
+    "downs_4/AttentionBlock_0/norm/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        16,
+        16,
+        256
+      ],
+      "stage": "encoder"
+    },
+    "downs_4/AttentionBlock_0/softmax": {
+      "family": "softmax",
+      "shape": [
+        20,
+        256,
+        256
+      ],
+      "stage": "encoder"
+    },
+    "downs_6/GroupNorm_0/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        8,
+        8,
+        256
+      ],
+      "stage": "encoder"
+    },
+    "downs_6/act_in": {
+      "family": "silu",
+      "shape": [
+        20,
+        8,
+        8,
+        256
+      ],
+      "stage": "encoder"
+    },
+    "downs_6/act_time": {
+      "family": "silu",
+      "shape": [
+        20,
+        512
+      ],
+      "stage": "encoder"
+    },
+    "downs_6/GroupNorm_1/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        8,
+        8,
+        256
+      ],
+      "stage": "encoder"
+    },
+    "downs_6/act_out": {
+      "family": "silu",
+      "shape": [
+        20,
+        8,
+        8,
+        256
+      ],
+      "stage": "encoder"
+    },
+    "downs_7/GroupNorm_0/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        8,
+        8,
+        256
+      ],
+      "stage": "encoder"
+    },
+    "downs_7/act_in": {
+      "family": "silu",
+      "shape": [
+        20,
+        8,
+        8,
+        256
+      ],
+      "stage": "encoder"
+    },
+    "downs_7/act_time": {
+      "family": "silu",
+      "shape": [
+        20,
+        512
+      ],
+      "stage": "encoder"
+    },
+    "downs_7/GroupNorm_1/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        8,
+        8,
+        256
+      ],
+      "stage": "encoder"
+    },
+    "downs_7/act_out": {
+      "family": "silu",
+      "shape": [
+        20,
+        8,
+        8,
+        256
+      ],
+      "stage": "encoder"
+    },
+    "downs_9/GroupNorm_0/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        4,
+        4,
+        256
+      ],
+      "stage": "encoder"
+    },
+    "downs_9/act_in": {
+      "family": "silu",
+      "shape": [
+        20,
+        4,
+        4,
+        256
+      ],
+      "stage": "encoder"
+    },
+    "downs_9/act_time": {
+      "family": "silu",
+      "shape": [
+        20,
+        512
+      ],
+      "stage": "encoder"
+    },
+    "downs_9/GroupNorm_1/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        4,
+        4,
+        256
+      ],
+      "stage": "encoder"
+    },
+    "downs_9/act_out": {
+      "family": "silu",
+      "shape": [
+        20,
+        4,
+        4,
+        256
+      ],
+      "stage": "encoder"
+    },
+    "downs_10/GroupNorm_0/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        4,
+        4,
+        256
+      ],
+      "stage": "encoder"
+    },
+    "downs_10/act_in": {
+      "family": "silu",
+      "shape": [
+        20,
+        4,
+        4,
+        256
+      ],
+      "stage": "encoder"
+    },
+    "downs_10/act_time": {
+      "family": "silu",
+      "shape": [
+        20,
+        512
+      ],
+      "stage": "encoder"
+    },
+    "downs_10/GroupNorm_1/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        4,
+        4,
+        256
+      ],
+      "stage": "encoder"
+    },
+    "downs_10/act_out": {
+      "family": "silu",
+      "shape": [
+        20,
+        4,
+        4,
+        256
+      ],
+      "stage": "encoder"
+    },
+    "mid_0/GroupNorm_0/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        4,
+        4,
+        256
+      ],
+      "stage": "middle"
+    },
+    "mid_0/act_in": {
+      "family": "silu",
+      "shape": [
+        20,
+        4,
+        4,
+        256
+      ],
+      "stage": "middle"
+    },
+    "mid_0/act_time": {
+      "family": "silu",
+      "shape": [
+        20,
+        512
+      ],
+      "stage": "middle"
+    },
+    "mid_0/GroupNorm_1/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        4,
+        4,
+        256
+      ],
+      "stage": "middle"
+    },
+    "mid_0/act_out": {
+      "family": "silu",
+      "shape": [
+        20,
+        4,
+        4,
+        256
+      ],
+      "stage": "middle"
+    },
+    "mid_0/AttentionBlock_0/norm/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        4,
+        4,
+        256
+      ],
+      "stage": "middle"
+    },
+    "mid_0/AttentionBlock_0/softmax": {
+      "family": "softmax",
+      "shape": [
+        20,
+        16,
+        16
+      ],
+      "stage": "middle"
+    },
+    "mid_1/GroupNorm_0/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        4,
+        4,
+        256
+      ],
+      "stage": "middle"
+    },
+    "mid_1/act_in": {
+      "family": "silu",
+      "shape": [
+        20,
+        4,
+        4,
+        256
+      ],
+      "stage": "middle"
+    },
+    "mid_1/act_time": {
+      "family": "silu",
+      "shape": [
+        20,
+        512
+      ],
+      "stage": "middle"
+    },
+    "mid_1/GroupNorm_1/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        4,
+        4,
+        256
+      ],
+      "stage": "middle"
+    },
+    "mid_1/act_out": {
+      "family": "silu",
+      "shape": [
+        20,
+        4,
+        4,
+        256
+      ],
+      "stage": "middle"
+    },
+    "ups_0/GroupNorm_0/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        4,
+        4,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_0/act_in": {
+      "family": "silu",
+      "shape": [
+        20,
+        4,
+        4,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_0/act_time": {
+      "family": "silu",
+      "shape": [
+        20,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_0/GroupNorm_1/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        4,
+        4,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_0/act_out": {
+      "family": "silu",
+      "shape": [
+        20,
+        4,
+        4,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_1/GroupNorm_0/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        4,
+        4,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_1/act_in": {
+      "family": "silu",
+      "shape": [
+        20,
+        4,
+        4,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_1/act_time": {
+      "family": "silu",
+      "shape": [
+        20,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_1/GroupNorm_1/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        4,
+        4,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_1/act_out": {
+      "family": "silu",
+      "shape": [
+        20,
+        4,
+        4,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_2/GroupNorm_0/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        4,
+        4,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_2/act_in": {
+      "family": "silu",
+      "shape": [
+        20,
+        4,
+        4,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_2/act_time": {
+      "family": "silu",
+      "shape": [
+        20,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_2/GroupNorm_1/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        4,
+        4,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_2/act_out": {
+      "family": "silu",
+      "shape": [
+        20,
+        4,
+        4,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_4/GroupNorm_0/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        8,
+        8,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_4/act_in": {
+      "family": "silu",
+      "shape": [
+        20,
+        8,
+        8,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_4/act_time": {
+      "family": "silu",
+      "shape": [
+        20,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_4/GroupNorm_1/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        8,
+        8,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_4/act_out": {
+      "family": "silu",
+      "shape": [
+        20,
+        8,
+        8,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_5/GroupNorm_0/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        8,
+        8,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_5/act_in": {
+      "family": "silu",
+      "shape": [
+        20,
+        8,
+        8,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_5/act_time": {
+      "family": "silu",
+      "shape": [
+        20,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_5/GroupNorm_1/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        8,
+        8,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_5/act_out": {
+      "family": "silu",
+      "shape": [
+        20,
+        8,
+        8,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_6/GroupNorm_0/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        8,
+        8,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_6/act_in": {
+      "family": "silu",
+      "shape": [
+        20,
+        8,
+        8,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_6/act_time": {
+      "family": "silu",
+      "shape": [
+        20,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_6/GroupNorm_1/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        8,
+        8,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_6/act_out": {
+      "family": "silu",
+      "shape": [
+        20,
+        8,
+        8,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_8/GroupNorm_0/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        16,
+        16,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_8/act_in": {
+      "family": "silu",
+      "shape": [
+        20,
+        16,
+        16,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_8/act_time": {
+      "family": "silu",
+      "shape": [
+        20,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_8/GroupNorm_1/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        16,
+        16,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_8/act_out": {
+      "family": "silu",
+      "shape": [
+        20,
+        16,
+        16,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_8/AttentionBlock_0/norm/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        16,
+        16,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_8/AttentionBlock_0/softmax": {
+      "family": "softmax",
+      "shape": [
+        20,
+        256,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_9/GroupNorm_0/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        16,
+        16,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_9/act_in": {
+      "family": "silu",
+      "shape": [
+        20,
+        16,
+        16,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_9/act_time": {
+      "family": "silu",
+      "shape": [
+        20,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_9/GroupNorm_1/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        16,
+        16,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_9/act_out": {
+      "family": "silu",
+      "shape": [
+        20,
+        16,
+        16,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_9/AttentionBlock_0/norm/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        16,
+        16,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_9/AttentionBlock_0/softmax": {
+      "family": "softmax",
+      "shape": [
+        20,
+        256,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_10/GroupNorm_0/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        16,
+        16,
+        384
+      ],
+      "stage": "decoder"
+    },
+    "ups_10/act_in": {
+      "family": "silu",
+      "shape": [
+        20,
+        16,
+        16,
+        384
+      ],
+      "stage": "decoder"
+    },
+    "ups_10/act_time": {
+      "family": "silu",
+      "shape": [
+        20,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_10/GroupNorm_1/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        16,
+        16,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_10/act_out": {
+      "family": "silu",
+      "shape": [
+        20,
+        16,
+        16,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_10/AttentionBlock_0/norm/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        16,
+        16,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_10/AttentionBlock_0/softmax": {
+      "family": "softmax",
+      "shape": [
+        20,
+        256,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_12/GroupNorm_0/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        32,
+        32,
+        384
+      ],
+      "stage": "decoder"
+    },
+    "ups_12/act_in": {
+      "family": "silu",
+      "shape": [
+        20,
+        32,
+        32,
+        384
+      ],
+      "stage": "decoder"
+    },
+    "ups_12/act_time": {
+      "family": "silu",
+      "shape": [
+        20,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_12/GroupNorm_1/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        32,
+        32,
+        128
+      ],
+      "stage": "decoder"
+    },
+    "ups_12/act_out": {
+      "family": "silu",
+      "shape": [
+        20,
+        32,
+        32,
+        128
+      ],
+      "stage": "decoder"
+    },
+    "ups_13/GroupNorm_0/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        32,
+        32,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_13/act_in": {
+      "family": "silu",
+      "shape": [
+        20,
+        32,
+        32,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_13/act_time": {
+      "family": "silu",
+      "shape": [
+        20,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_13/GroupNorm_1/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        32,
+        32,
+        128
+      ],
+      "stage": "decoder"
+    },
+    "ups_13/act_out": {
+      "family": "silu",
+      "shape": [
+        20,
+        32,
+        32,
+        128
+      ],
+      "stage": "decoder"
+    },
+    "ups_14/GroupNorm_0/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        32,
+        32,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_14/act_in": {
+      "family": "silu",
+      "shape": [
+        20,
+        32,
+        32,
+        256
+      ],
+      "stage": "decoder"
+    },
+    "ups_14/act_time": {
+      "family": "silu",
+      "shape": [
+        20,
+        512
+      ],
+      "stage": "decoder"
+    },
+    "ups_14/GroupNorm_1/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        32,
+        32,
+        128
+      ],
+      "stage": "decoder"
+    },
+    "ups_14/act_out": {
+      "family": "silu",
+      "shape": [
+        20,
+        32,
+        32,
+        128
+      ],
+      "stage": "decoder"
+    },
+    "out_norm/groupnorm": {
+      "family": "groupnorm",
+      "shape": [
+        20,
+        32,
+        32,
+        128
+      ],
+      "stage": "boundary"
+    },
+    "act_final": {
+      "family": "silu",
+      "shape": [
+        20,
+        32,
+        32,
+        128
+      ],
+      "stage": "boundary"
+    }
+  },
+  "devices": [
+    "cuda:0"
+  ],
+  "python": "3.10.20 (main, Mar 11 2026, 17:46:40) [GCC 14.3.0]",
+  "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31",
+  "jax": "0.6.2",
+  "numpy": "1.26.4"
+}

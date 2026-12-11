@@ -1,0 +1,263 @@
+[
+  {
+    "operator_id": "s_secant",
+    "family": "silu",
+    "role": "new",
+    "design_origin": "public collocation or constrained offline fit",
+    "math_and_dag": "operator_design_audit.md",
+    "design_sha256": "08b7c0dcb8d4121d4ee79e648347be7d62687db60db9c5367435a98c39161c64",
+    "coefficient_file": "operator_coefficients.json",
+    "backend_mapping_status": "primitive_composition_only",
+    "uses_fssdm_approximation": false,
+    "children": [],
+    "search_eligible": true
+  },
+  {
+    "operator_id": "s_gate",
+    "family": "silu",
+    "role": "new",
+    "design_origin": "public collocation or constrained offline fit",
+    "math_and_dag": "operator_design_audit.md",
+    "design_sha256": "08b7c0dcb8d4121d4ee79e648347be7d62687db60db9c5367435a98c39161c64",
+    "coefficient_file": "operator_coefficients.json",
+    "backend_mapping_status": "primitive_composition_only",
+    "uses_fssdm_approximation": false,
+    "children": [],
+    "search_eligible": true
+  },
+  {
+    "operator_id": "s_even",
+    "family": "silu",
+    "role": "new",
+    "design_origin": "public collocation or constrained offline fit",
+    "math_and_dag": "operator_design_audit.md",
+    "design_sha256": "08b7c0dcb8d4121d4ee79e648347be7d62687db60db9c5367435a98c39161c64",
+    "coefficient_file": "operator_coefficients.json",
+    "backend_mapping_status": "primitive_composition_only",
+    "uses_fssdm_approximation": false,
+    "children": [],
+    "search_eligible": true
+  },
+  {
+    "operator_id": "e_secant",
+    "family": "exp",
+    "role": "new",
+    "design_origin": "public collocation or constrained offline fit",
+    "math_and_dag": "operator_design_audit.md",
+    "design_sha256": "08b7c0dcb8d4121d4ee79e648347be7d62687db60db9c5367435a98c39161c64",
+    "coefficient_file": "operator_coefficients.json",
+    "backend_mapping_status": "primitive_composition_only",
+    "uses_fssdm_approximation": false,
+    "children": [],
+    "search_eligible": true
+  },
+  {
+    "operator_id": "e_bucket",
+    "family": "exp",
+    "role": "new",
+    "design_origin": "public collocation or constrained offline fit",
+    "math_and_dag": "operator_design_audit.md",
+    "design_sha256": "08b7c0dcb8d4121d4ee79e648347be7d62687db60db9c5367435a98c39161c64",
+    "coefficient_file": "operator_coefficients.json",
+    "backend_mapping_status": "primitive_composition_only",
+    "uses_fssdm_approximation": false,
+    "children": [],
+    "search_eligible": true
+  },
+  {
+    "operator_id": "e_cubic",
+    "family": "exp",
+    "role": "new",
+    "design_origin": "public collocation or constrained offline fit",
+    "math_and_dag": "operator_design_audit.md",
+    "design_sha256": "08b7c0dcb8d4121d4ee79e648347be7d62687db60db9c5367435a98c39161c64",
+    "coefficient_file": "operator_coefficients.json",
+    "backend_mapping_status": "primitive_composition_only",
+    "uses_fssdm_approximation": false,
+    "children": [],
+    "search_eligible": true
+  },
+  {
+    "operator_id": "e_secant+r_secant",
+    "family": "softmax",
+    "role": "new",
+    "design_origin": "public collocation or constrained offline fit",
+    "math_and_dag": "operator_design_audit.md",
+    "design_sha256": "08b7c0dcb8d4121d4ee79e648347be7d62687db60db9c5367435a98c39161c64",
+    "coefficient_file": "operator_coefficients.json",
+    "backend_mapping_status": "primitive_composition_only",
+    "uses_fssdm_approximation": false,
+    "children": [
+      "e_secant",
+      "r_secant"
+    ],
+    "search_eligible": true
+  },
+  {
+    "operator_id": "e_secant+r_bucket",
+    "family": "softmax",
+    "role": "new",
+    "design_origin": "public collocation or constrained offline fit",
+    "math_and_dag": "operator_design_audit.md",
+    "design_sha256": "08b7c0dcb8d4121d4ee79e648347be7d62687db60db9c5367435a98c39161c64",
+    "coefficient_file": "operator_coefficients.json",
+    "backend_mapping_status": "primitive_composition_only",
+    "uses_fssdm_approximation": false,
+    "children": [
+      "e_secant",
+      "r_bucket"
+    ],
+    "search_eligible": true
+  },
+  {
+    "operator_id": "e_secant+r_residual",
+    "family": "softmax",
+    "role": "new",
+    "design_origin": "public collocation or constrained offline fit",
+    "math_and_dag": "operator_design_audit.md",
+    "design_sha256": "08b7c0dcb8d4121d4ee79e648347be7d62687db60db9c5367435a98c39161c64",
+    "coefficient_file": "operator_coefficients.json",
+    "backend_mapping_status": "primitive_composition_only",
+    "uses_fssdm_approximation": false,
+    "children": [
+      "e_secant",
+      "r_residual"
+    ],
+    "search_eligible": true
+  },
+  {
+    "operator_id": "e_bucket+r_secant",
+    "family": "softmax",
+    "role": "new",
+    "design_origin": "public collocation or constrained offline fit",
+    "math_and_dag": "operator_design_audit.md",
+    "design_sha256": "08b7c0dcb8d4121d4ee79e648347be7d62687db60db9c5367435a98c39161c64",
+    "coefficient_file": "operator_coefficients.json",
+    "backend_mapping_status": "primitive_composition_only",
+    "uses_fssdm_approximation": false,
+    "children": [
+      "e_bucket",
+      "r_secant"
+    ],
+    "search_eligible": true
+  },
+  {
+    "operator_id": "e_bucket+r_bucket",
+    "family": "softmax",
+    "role": "new",
+    "design_origin": "public collocation or constrained offline fit",
+    "math_and_dag": "operator_design_audit.md",
+    "design_sha256": "08b7c0dcb8d4121d4ee79e648347be7d62687db60db9c5367435a98c39161c64",
+    "coefficient_file": "operator_coefficients.json",
+    "backend_mapping_status": "primitive_composition_only",
+    "uses_fssdm_approximation": false,
+    "children": [
+      "e_bucket",
+      "r_bucket"
+    ],
+    "search_eligible": true
+  },
+  {
+    "operator_id": "e_bucket+r_residual",
+    "family": "softmax",
+    "role": "new",
+    "design_origin": "public collocation or constrained offline fit",
+    "math_and_dag": "operator_design_audit.md",
+    "design_sha256": "08b7c0dcb8d4121d4ee79e648347be7d62687db60db9c5367435a98c39161c64",
+    "coefficient_file": "operator_coefficients.json",
+    "backend_mapping_status": "primitive_composition_only",
+    "uses_fssdm_approximation": false,
+    "children": [
+      "e_bucket",
+      "r_residual"
+    ],
+    "search_eligible": true
+  },
+  {
+    "operator_id": "e_cubic+r_secant",
+    "family": "softmax",
+    "role": "new",
+    "design_origin": "public collocation or constrained offline fit",
+    "math_and_dag": "operator_design_audit.md",
+    "design_sha256": "08b7c0dcb8d4121d4ee79e648347be7d62687db60db9c5367435a98c39161c64",
+    "coefficient_file": "operator_coefficients.json",
+    "backend_mapping_status": "primitive_composition_only",
+    "uses_fssdm_approximation": false,
+    "children": [
+      "e_cubic",
+      "r_secant"
+    ],
+    "search_eligible": true
+  },
+  {
+    "operator_id": "e_cubic+r_bucket",
+    "family": "softmax",
+    "role": "new",
+    "design_origin": "public collocation or constrained offline fit",
+    "math_and_dag": "operator_design_audit.md",
+    "design_sha256": "08b7c0dcb8d4121d4ee79e648347be7d62687db60db9c5367435a98c39161c64",
+    "coefficient_file": "operator_coefficients.json",
+    "backend_mapping_status": "primitive_composition_only",
+    "uses_fssdm_approximation": false,
+    "children": [
+      "e_cubic",
+      "r_bucket"
+    ],
+    "search_eligible": true
+  },
+  {
+    "operator_id": "e_cubic+r_residual",
+    "family": "softmax",
+    "role": "new",
+    "design_origin": "public collocation or constrained offline fit",
+    "math_and_dag": "operator_design_audit.md",
+    "design_sha256": "08b7c0dcb8d4121d4ee79e648347be7d62687db60db9c5367435a98c39161c64",
+    "coefficient_file": "operator_coefficients.json",
+    "backend_mapping_status": "primitive_composition_only",
+    "uses_fssdm_approximation": false,
+    "children": [
+      "e_cubic",
+      "r_residual"
+    ],
+    "search_eligible": true
+  },
+  {
+    "operator_id": "g_gain",
+    "family": "groupnorm",
+    "role": "new",
+    "design_origin": "public collocation or constrained offline fit",
+    "math_and_dag": "operator_design_audit.md",
+    "design_sha256": "08b7c0dcb8d4121d4ee79e648347be7d62687db60db9c5367435a98c39161c64",
+    "coefficient_file": "operator_coefficients.json",
+    "backend_mapping_status": "primitive_composition_only",
+    "uses_fssdm_approximation": false,
+    "children": [],
+    "search_eligible": true
+  },
+  {
+    "operator_id": "g_secant",
+    "family": "groupnorm",
+    "role": "new",
+    "design_origin": "public collocation or constrained offline fit",
+    "math_and_dag": "operator_design_audit.md",
+    "design_sha256": "08b7c0dcb8d4121d4ee79e648347be7d62687db60db9c5367435a98c39161c64",
+    "coefficient_file": "operator_coefficients.json",
+    "backend_mapping_status": "primitive_composition_only",
+    "uses_fssdm_approximation": false,
+    "children": [],
+    "search_eligible": true
+  },
+  {
+    "operator_id": "g_quadratic",
+    "family": "groupnorm",
+    "role": "new",
+    "design_origin": "public collocation or constrained offline fit",
+    "math_and_dag": "operator_design_audit.md",
+    "design_sha256": "08b7c0dcb8d4121d4ee79e648347be7d62687db60db9c5367435a98c39161c64",
+    "coefficient_file": "operator_coefficients.json",
+    "backend_mapping_status": "primitive_composition_only",
+    "uses_fssdm_approximation": false,
+    "children": [],
+    "search_eligible": true
+  }
+]

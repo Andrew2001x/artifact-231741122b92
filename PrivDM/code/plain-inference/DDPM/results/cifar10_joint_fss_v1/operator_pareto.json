@@ -1,0 +1,49 @@
+{
+  "silu/1": [
+    "s_secant",
+    "s_gate",
+    "s_even"
+  ],
+  "exp/1": [
+    "e_secant",
+    "e_bucket",
+    "e_cubic"
+  ],
+  "softmax/16": [
+    "e_secant+r_secant",
+    "e_secant+r_bucket",
+    "e_secant+r_residual",
+    "e_bucket+r_secant",
+    "e_bucket+r_bucket",
+    "e_bucket+r_residual",
+    "e_cubic+r_secant",
+    "e_cubic+r_bucket",
+    "e_cubic+r_residual"
+  ],
+  "softmax/256": [
+    "e_secant+r_secant",
+    "e_secant+r_bucket",
+    "e_secant+r_residual",
+    "e_bucket+r_secant",
+    "e_bucket+r_bucket",
+    "e_bucket+r_residual",
+    "e_cubic+r_secant",
+    "e_cubic+r_bucket",
+    "e_cubic+r_residual"
+  ],
+  "groupnorm/784": [
+    "g_gain",
+    "g_secant",
+    "g_quadratic"
+  ],
+  "groupnorm/1568": [
+    "g_gain",
+    "g_secant",
+    "g_quadratic"
+  ],
+  "groupnorm/3136": [
+    "g_gain",
+    "g_secant",
+    "g_quadratic"
+  ]
+}

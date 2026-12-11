@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "cost_scope": "nonlinear authenticated scalar gates on the checkpoint graph; Table I normalization core augmented by the private affine multiplication and scaling on each element",
+  "search_weights_Lf_Lr_Lc": [1,1,1],
+  "interpretation": "abstract gate score for ordering, not measured time",
+  "sensitivity_weights": [[1,1,1],[4,1,1],[1,4,1],[1,1,4]],
+  "pilot_front": ["min_sum_gates","min_fid_std"],
+  "validation_shortlist": "retain at most eight nondominated pilot points at equally spaced ranks by gate score, including both endpoints; lexicographic tie-break by candidate id",
+  "p3_frozen_control": "minimum Euclidean distance to componentwise ideal after min-max normalization of validation FID and sum of gates on the validation frontier, candidate ID breaks ties",
+  "p4_p5_feasibility": {"max_fid_increase_over_frozen_p3":2.0,"max_accuracy_drop_over_frozen_p3":0.02},
+  "reference_table_III_used_for_selection": false,
+  "pilot_seed": 243,
+  "validation_seed": 343,
+  "final_seeds": [42,43,44]
+}

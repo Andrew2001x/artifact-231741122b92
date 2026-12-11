@@ -1,0 +1,5 @@
+{
+  "layer_screen": "16 proxy evaluations per K in {1,2,4} per strategy, then up to two pilots and one validation per stratum",
+  "architecture_screen": "cross three widths, two depths and eight attention masks; separately select one attention-only, width-reduced and depth-reduced intervention closest to 85 percent of the original nonlinear gate score; train each for 300 equal-budget updates",
+  "final_freeze": "consider the validated global frontier, guided layer configurations and trained architectures; low cost and balanced must meet the P3-relative quality constraints, high quality has minimum validation FID under the maximum P3 validation gate score; aliases with identical schedule and weights share runs"
+}

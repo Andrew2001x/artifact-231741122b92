@@ -1,0 +1,29 @@
+seed: 42
+run_dir: results
+asset_dir: assets
+source_root: upstream/CipherDM-April
+release_sha256: 2f7554453471f7f893cba78e067cf008950adaf601f68b0f7d9b341e5972ff18
+fssdm_commit: 3d4aac98de59fd4c708f12eeba803b5aa15d8c4a
+model_commit: 17e15ed4f12c75b057672e207156118e0e3027b4
+fraction_bits: 24
+operator_points: 10000
+group_epsilon: 0.000001
+variance_upper: 256
+row_lengths: [49, 196]
+max_row_sum_error: 0.03
+smoke: 32
+calibration: 512
+pilot: 512
+validation: 2000
+batch: 32
+steps: 20
+global_budget: 81
+validation_keep: 8
+layer_budget: 48
+architecture_budget: 48
+distill_steps: 300
+max_fid_increase: 2.0
+max_accuracy_drop: 0.02
+final_n: 10000
+final_seeds: [42, 43, 44]
+step_sweep: [5, 10, 20, 50]
